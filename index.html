@@ -1,773 +1,881 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vamshi Krishna Macha | AI Engineer · Computer Vision · RAG · LLMOps</title>
-  <meta name="description" content="Vamshi Krishna Macha — AI Engineer specializing in Computer Vision, Retrieval-Augmented Generation, Agentic AI Evaluation, and LLMOps. Building production-grade, observable intelligent systems.">
-  <meta name="keywords" content="AI Engineer, Computer Vision, RAG, LLMOps, MLOps, Generative AI, Agentic AI, YOLOv8, YOLOv11, LangChain, Evaluation Engineering">
-  <meta name="theme-color" content="#050508">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vamshi Krishna Macha — AI Engineer specializing in Agentic AI, RAG orchestration, Computer Vision, LLMOps, and hyperscale intelligent architectures. Oracle OCI Architect, WorldQuant MScFE Fellow." />
+  <meta name="keywords" content="AI Engineer, Agentic AI, RAG, LLMOps, Computer Vision, MLOps, LangChain, Generative AI, Vamshi Krishna Macha" />
+  <meta name="author" content="Vamshi Krishna Macha" />
+  <meta property="og:title" content="Vamshi Krishna Macha — AI Engineer" />
+  <meta property="og:description" content="Building hyperscale intelligent systems: Agentic AI, RAG pipelines, Computer Vision, and LLMOps." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vamshikrishnamacha.github.io" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>Vamshi Krishna Macha — AI Engineer & Architect</title>
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Vamshi Krishna Macha | AI Engineer · Computer Vision · RAG · LLMOps">
-  <meta property="og:description" content="AI Engineer specializing in Computer Vision, RAG, Agentic AI Evaluation, and LLMOps — architecting production-grade, observable AI systems.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/157317500?v=4">
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vamshi Krishna Macha | AI Engineer · Computer Vision · RAG · LLMOps">
-  <meta name="twitter:description" content="AI Engineer specializing in Computer Vision, RAG, Agentic AI Evaluation, and LLMOps.">
-  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/157317500?v=4">
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
-
-  <!-- Fallback styling for the new Experience section, in case assets/css/style.css hasn't been updated yet -->
-  <style>
-    .experience-timeline { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem; }
-    .experience-card { padding: 1.75rem; border-radius: 14px; }
-    .experience-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
-    .experience-role { font-size: 1.15rem; font-weight: 700; margin: 0 0 0.25rem 0; }
-    .experience-company { margin: 0; opacity: 0.75; font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; }
-    .experience-date { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; opacity: 0.7; white-space: nowrap; }
-    .experience-list { margin: 0 0 1rem 0; padding-left: 1.1rem; line-height: 1.6; }
-    .experience-list li { margin-bottom: 0.5rem; }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- LOADER -->
-  <div id="loader" class="loader" aria-hidden="true">
-    <div class="loader-dot"></div>
-    <p class="loader-text">Initializing AI Engine<span class="loader-dots">...</span></p>
-  </div>
 
-  <!-- NAVIGATION -->
-  <nav id="navbar" class="navbar" aria-label="Main navigation">
-    <div class="nav-container">
-      <a href="#" class="nav-logo" aria-label="Home">VKM</a>
+  <!-- ============================================================
+       NAVIGATION
+       Agent 2 (Architect): nav landmark, skip-link, ARIA labels
+  ============================================================ -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
-
-      <ul id="nav-menu" class="nav-menu" role="menubar">
-        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
-        <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
-        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
-        <li role="none"><a href="#research" class="nav-link" role="menuitem">Research</a></li>
-        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
-        <li role="none"><a href="#certs" class="nav-link" role="menuitem">Certs</a></li>
-        <li role="none"><a href="#awards" class="nav-link" role="menuitem">Awards</a></li>
-        <li role="none"><a href="#contact" class="nav-link nav-cta" role="menuitem">Contact</a></li>
+  <nav id="navbar" role="navigation" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Vamshi Krishna Macha — home">
+        <span class="logo-bracket">&lt;</span>VKM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about"         class="nav-link">About</a></li>
+        <li><a href="#skills"        class="nav-link">Skills</a></li>
+        <li><a href="#experience"    class="nav-link">Experience</a></li>
+        <li><a href="#projects"      class="nav-link">Projects</a></li>
+        <li><a href="#education"     class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#contact"       class="nav-link nav-cta" id="nav-contact-btn">Contact</a></li>
       </ul>
+      <button class="nav-hamburger" id="hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </nav>
 
-  <!-- HERO -->
-  <section id="hero" class="hero" aria-label="Hero">
-    <canvas id="mesh-canvas" class="mesh-canvas" aria-hidden="true"></canvas>
-    <div class="hero-content">
-      <h1 class="hero-name">Vamshi Krishna Macha</h1>
-      <div class="role-carousel" aria-live="polite" aria-atomic="true">
-        <span class="role-prefix">I am an </span>
-        <span id="role-text" class="role-text">AI Engineer</span>
-      </div>
-      <p class="hero-tagline">Architecting production-grade, observable, and rigorously evaluated AI systems — from edge inference to enterprise RAG.</p>
-      <div class="hero-cta-row">
-        <a href="#contact" class="btn btn-primary">Download Resume</a>
-        <a href="https://github.com/VamshiKrishnaMacha" class="btn btn-glass" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/" class="btn btn-glass" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:vamshikrishnamacha1358@gmail.com" class="btn btn-glass">Email</a>
-      </div>
-      <img src="https://github.com/VamshiKrishnaMacha/VamshiKrishnaMacha/raw/main/e16d7480-116a-11ee-ae7f-9b70a12950e7.gif" alt="Workstation animation" class="hero-gif" loading="lazy">
-    </div>
-    <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
-      <span class="scroll-arrow"></span>
-    </a>
-  </section>
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#about"          class="drawer-link">About</a></li>
+      <li><a href="#skills"         class="drawer-link">Skills</a></li>
+      <li><a href="#experience"     class="drawer-link">Experience</a></li>
+      <li><a href="#projects"       class="drawer-link">Projects</a></li>
+      <li><a href="#education"      class="drawer-link">Education</a></li>
+      <li><a href="#certifications" class="drawer-link">Certifications</a></li>
+      <li><a href="#contact"        class="drawer-link">Contact</a></li>
+    </ul>
+  </div>
 
-  <!-- ABOUT -->
-  <section id="about" class="section about" aria-labelledby="about-heading">
-    <div class="container">
-      <h2 id="about-heading" class="section-title">About</h2>
-      <div class="about-grid">
-        <div class="about-image-col">
-          <div class="profile-ring">
-            <img src="https://avatars.githubusercontent.com/u/157317500?v=4" alt="Vamshi Krishna Macha portrait" class="profile-img" loading="lazy">
-          </div>
+  <main id="main-content">
+
+    <!-- ============================================================
+         HERO SECTION
+         Agent 1 (Visionary): Particle canvas bg, viewport clamp typography,
+         staggered word-by-word reveal, scroll cue animation
+    ============================================================ -->
+    <section id="hero" aria-label="Introduction">
+      <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+      <!-- Gradient mesh blobs -->
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="blob blob-3" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal-item">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for Opportunities · Hyderabad, India</span>
         </div>
-        <div class="about-text-col">
-          <div class="glass about-card">
-            <p class="about-bio">
-              AI Engineer / Evaluation Specialist at Handshake and AI Research &amp; Engineering Intern at AiSPRY, Hyderabad, with 4 years of progressive experience spanning computer vision, Retrieval-Augmented Generation, agentic AI evaluation, and LLMOps. I architect and ship production systems that hold up under adversarial scrutiny — real-time defect detection at sub-200ms edge latency, benchmark-hardened agentic evaluation pipelines at ~1e-12 NRMSE, and RAG architectures instrumented end-to-end for observability. My engineering philosophy prioritizes rigor over demos: every system I build is measured, monitored, and reproducible.
+
+        <h1 class="hero-name">
+          <span class="reveal-word">Vamshi</span>
+          <span class="reveal-word">Krishna</span>
+          <span class="reveal-word accent-gradient">Macha</span>
+        </h1>
+
+        <p class="hero-title reveal-item">
+          AI Engineer &amp; Architect
+          <span class="title-sep" aria-hidden="true">·</span>
+          <span class="type-cycle" id="type-cycle" aria-live="polite">Agentic AI Systems</span>
+        </p>
+
+        <p class="hero-sub reveal-item">
+          Designing hyperscale intelligent systems — from autonomous <strong>RAG orchestration</strong>
+          and <strong>multi-agent workflows</strong> to production <strong>Computer Vision</strong>
+          platforms deployed at national infrastructure scale.
+        </p>
+
+        <div class="hero-badges reveal-item" aria-label="Key credentials">
+          <span class="badge">🏛️ Oracle OCI Architect</span>
+          <span class="badge">🎓 WorldQuant MScFE Fellow</span>
+          <span class="badge">🥇 NSO Gold Medalist</span>
+          <span class="badge">🤖 AI Engineer @ AiSPRY</span>
+        </div>
+
+        <div class="hero-actions reveal-item">
+          <a href="#projects" class="btn-primary" id="hero-projects-btn">View Projects</a>
+          <a href="#contact"  class="btn-secondary" id="hero-contact-btn">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue-line"></span>
+        <span class="scroll-cue-text">scroll</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT / STATS
+         Agent 1: Glassmorphism card, animated counters
+         Agent 3: High-signal lead — quantified impact first
+    ============================================================ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// ABOUT</div>
+        <h2 id="about-heading" class="section-heading reveal-item">Engineering Intelligence<br/>at Scale</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal-item">
+            <p>
+              I engineer <strong>end-to-end AI systems</strong> — not just models.
+              My work spans <strong>Agentic AI architectures</strong>, <strong>RAG pipelines</strong>,
+              <strong>LLMOps</strong>, <strong>Computer Vision</strong>, and
+              <strong>autonomous reasoning systems</strong> deployed in production at national scale
+              (Indian Railways, international road safety projects).
             </p>
-            <div class="status-badge">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>Open to AI Engineering Roles</span>
+            <p>
+              My engineering philosophy: <em>more models ≠ better AI</em>. The real challenge
+              is designing orchestration systems that intelligently route, evaluate, and combine
+              model outputs — achieving reliability through architecture, not brute force.
+            </p>
+            <p>
+              Currently building at <strong>AiSPRY</strong> (computer vision for Indian Railways)
+              and <strong>Handshake</strong> (agentic AI evaluation benchmarks achieving
+              ~1e-12 NRMSE precision).
+            </p>
+            <div class="about-links">
+              <a href="https://linkedin.com/in/vamshi-krishna-macha-56b9181b4" target="_blank" rel="noopener noreferrer" class="social-link" id="linkedin-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/vamshikrishnamacha" target="_blank" rel="noopener noreferrer" class="social-link" id="github-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                GitHub
+              </a>
             </div>
-            <blockquote class="philosophy-quote">
-              "Production AI is not a model — it is a measured, observable, and adversarially-tested system, end to end."
-            </blockquote>
           </div>
-          <div class="stats-row">
-            <div class="stat-item">
-              <span class="stat-number" data-target="4">0</span>
-              <span class="stat-label">Years Experience</span>
+
+          <div class="stats-grid reveal-item">
+            <div class="stat-card glass-card">
+              <span class="stat-num" data-target="63" data-suffix="+">0</span>
+              <span class="stat-label">Certifications</span>
             </div>
-            <div class="stat-item">
-              <span class="stat-number" data-target="0.98" data-decimal="true">0</span>
-              <span class="stat-label">mAP Achieved</span>
+            <div class="stat-card glass-card">
+              <span class="stat-num" data-target="100" data-suffix="%">0</span>
+              <span class="stat-label">Regression Detection Rate</span>
             </div>
-            <div class="stat-item">
-              <span class="stat-number" data-target="50" data-suffix="+">0</span>
-              <span class="stat-label">Eval Benchmarks Built</span>
+            <div class="stat-card glass-card">
+              <span class="stat-num" data-target="248" data-suffix="">0</span>
+              <span class="stat-label">Tests Passing (RegressionNet)</span>
             </div>
-            <div class="stat-item">
-              <span class="stat-number" data-target="10" data-suffix="K+">0</span>
-              <span class="stat-label">Images Processed</span>
+            <div class="stat-card glass-card">
+              <span class="stat-num" data-target="36" data-suffix="/36">0</span>
+              <span class="stat-label">Regression Cases Detected</span>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Education -->
-      <div class="education-section">
-        <h3 class="subsection-title">Education</h3>
+    <!-- ============================================================
+         SKILLS BENTO GRID
+         Agent 1: Bento modular grid, glassmorphism tiles
+         Agent 3: Grouped by FAANG-signal domains
+    ============================================================ -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// SKILLS</div>
+        <h2 id="skills-heading" class="section-heading reveal-item">Technical Domains</h2>
+        <p class="section-sub reveal-item">Architected solutions across the full AI/ML stack — from research to production.</p>
+
+        <div class="bento-grid">
+
+          <!-- Large tile: Agentic AI -->
+          <article class="bento-tile bento-large glass-card reveal-item" aria-label="Agentic AI and LLM Orchestration">
+            <div class="bento-icon" aria-hidden="true">🤖</div>
+            <h3 class="bento-title">Agentic AI &amp; LLM Orchestration</h3>
+            <p class="bento-desc">Designed multi-agent Graph-of-Thoughts architectures with parallel execution, achieving 3× throughput via asyncio. Engineered adversarial benchmarks with Pass@K evaluation at ~1e-12 NRMSE precision.</p>
+            <div class="bento-tags">
+              <span class="tag">LangChain</span><span class="tag">LangGraph</span>
+              <span class="tag">LlamaIndex</span><span class="tag">n8n</span>
+              <span class="tag">AutoGen</span><span class="tag">AsyncIO</span>
+            </div>
+          </article>
+
+          <!-- RAG -->
+          <article class="bento-tile bento-medium glass-card reveal-item" aria-label="RAG and Vector Databases">
+            <div class="bento-icon" aria-hidden="true">🔍</div>
+            <h3 class="bento-title">RAG Pipelines &amp; Vector DBs</h3>
+            <p class="bento-desc">End-to-end RAG orchestration — chunking strategies, hybrid retrieval, and reranking for enterprise document intelligence.</p>
+            <div class="bento-tags">
+              <span class="tag">FAISS</span><span class="tag">Chroma</span>
+              <span class="tag">Pinecone</span><span class="tag">Weaviate</span>
+            </div>
+          </article>
+
+          <!-- Computer Vision -->
+          <article class="bento-tile bento-medium glass-card reveal-item" aria-label="Computer Vision">
+            <div class="bento-icon" aria-hidden="true">👁️</div>
+            <h3 class="bento-title">Computer Vision</h3>
+            <p class="bento-desc">Production CV platforms for Indian Railways &amp; international road safety. Hyperscale distributed inference with YOLO.</p>
+            <div class="bento-tags">
+              <span class="tag">YOLO</span><span class="tag">CNN</span>
+              <span class="tag">Roboflow</span><span class="tag">OpenCV</span>
+            </div>
+          </article>
+
+          <!-- MLOps -->
+          <article class="bento-tile bento-small glass-card reveal-item" aria-label="MLOps">
+            <div class="bento-icon" aria-hidden="true">⚙️</div>
+            <h3 class="bento-title">MLOps &amp; LLMOps</h3>
+            <div class="bento-tags">
+              <span class="tag">MLflow</span><span class="tag">Docker</span>
+              <span class="tag">Kubernetes</span><span class="tag">CI/CD</span>
+              <span class="tag">FastAPI</span>
+            </div>
+          </article>
+
+          <!-- Cloud -->
+          <article class="bento-tile bento-small glass-card reveal-item" aria-label="Cloud Infrastructure">
+            <div class="bento-icon" aria-hidden="true">☁️</div>
+            <h3 class="bento-title">Cloud &amp; Infrastructure</h3>
+            <div class="bento-tags">
+              <span class="tag">Oracle OCI</span><span class="tag">AWS</span>
+              <span class="tag">Azure AI</span><span class="tag">Redis</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </article>
+
+          <!-- Data Engineering -->
+          <article class="bento-tile bento-medium glass-card reveal-item" aria-label="Data Engineering">
+            <div class="bento-icon" aria-hidden="true">📊</div>
+            <h3 class="bento-title">Data Engineering &amp; Analytics</h3>
+            <p class="bento-desc">End-to-end data pipelines, stream processing, predictive modeling, and interactive dashboards for decision intelligence.</p>
+            <div class="bento-tags">
+              <span class="tag">Python</span><span class="tag">SQL</span>
+              <span class="tag">PySpark</span><span class="tag">Pandas</span>
+              <span class="tag">SPSS</span>
+            </div>
+          </article>
+
+          <!-- Deep Learning -->
+          <article class="bento-tile bento-medium glass-card reveal-item" aria-label="Deep Learning">
+            <div class="bento-icon" aria-hidden="true">🧠</div>
+            <h3 class="bento-title">Deep Learning &amp; NLP</h3>
+            <p class="bento-desc">CNN architectures, transformer fine-tuning, NLP pipelines, and Hugging Face model deployment at production scale.</p>
+            <div class="bento-tags">
+              <span class="tag">TensorFlow</span><span class="tag">PyTorch</span>
+              <span class="tag">Keras</span><span class="tag">Hugging Face</span>
+              <span class="tag">Transformers</span>
+            </div>
+          </article>
+
+          <!-- Financial Engineering -->
+          <article class="bento-tile bento-small glass-card reveal-item" aria-label="Financial Engineering">
+            <div class="bento-icon" aria-hidden="true">📈</div>
+            <h3 class="bento-title">Financial Engineering</h3>
+            <div class="bento-tags">
+              <span class="tag">MScFE</span><span class="tag">Quant Research</span>
+              <span class="tag">Risk Analytics</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE TIMELINE
+         Agent 2: Semantic <ol> timeline, proper time elements
+         Agent 3: Impact-first framing, quantified results
+    ============================================================ -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// EXPERIENCE</div>
+        <h2 id="experience-heading" class="section-heading reveal-item">Engineering History</h2>
+
+        <ol class="timeline" aria-label="Work experience timeline">
+
+          <!-- Handshake -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="timeline-dot-inner"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">AI Engineer / Evaluation Specialist</h3>
+                  <p class="timeline-company">Handshake <span class="timeline-type">· Part-time</span></p>
+                </div>
+                <time class="timeline-date" datetime="2026-07">Jul 2026 – Present</time>
+              </div>
+              <ul class="timeline-bullets" aria-label="Key achievements">
+                <li>Engineered and hardened <strong>agentic AI evaluation benchmarks</strong> for autonomous reasoning, adversarial task design, and repository-level debugging</li>
+                <li>Achieved <strong>~1e-12 NRMSE</strong> on reference validation through numerical error analysis and systematic elimination of exploitable solution shortcuts</li>
+                <li>Implemented <strong>Pass@K evaluation</strong> framework using Python, Docker, pytest, and CI/CD automated verifiers</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tag">Python</span><span class="tag">Docker</span><span class="tag">pytest</span>
+                <span class="tag">CI/CD</span><span class="tag">Git</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- AiSPRY: AI Research -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="timeline-dot-inner"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">AI Research &amp; Engineering Intern</h3>
+                  <p class="timeline-company">AiSPRY <span class="timeline-type">· Full-time · On-site</span></p>
+                </div>
+                <time class="timeline-date" datetime="2026-06">Jun 2026 – Present</time>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Contributed to an <strong>AI-powered computer vision platform for North Western Railway</strong> (Indian Railways) — a nationally-scaled infrastructure project</li>
+                <li>Architected and optimized <strong>distributed AI inference workflows</strong> using React, Flask, and YOLO for real-time damage detection</li>
+                <li>Engineered <strong>asynchronous task orchestration</strong> with Redis, MongoDB, and cloud storage to achieve horizontal scalability</li>
+                <li>Adhered to MLOps best practices across Docker-based deployment pipelines</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tag">YOLO</span><span class="tag">Flask</span><span class="tag">React</span>
+                <span class="tag">Redis</span><span class="tag">MongoDB</span><span class="tag">Docker</span><span class="tag">MLOps</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- AiSPRY: AI Engineering -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="timeline-dot-inner"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">AI Engineering Intern</h3>
+                  <p class="timeline-company">AiSPRY <span class="timeline-type">· Full-time · On-site</span></p>
+                </div>
+                <time class="timeline-date" datetime="2026-04">Apr – Jun 2026</time>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Spearheaded design, architecture, and deployment of <strong>enterprise-scale AI systems</strong> across the full Generative AI + Agentic AI stack</li>
+                <li>Delivered production-grade solutions leveraging <strong>LangChain, LlamaIndex, RAG pipelines, Vector Databases, and LLMOps</strong></li>
+                <li>Built cloud-native infrastructure with <strong>Kubernetes + CI/CD</strong> for secure, scalable intelligent application delivery</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tag">LangChain</span><span class="tag">LlamaIndex</span><span class="tag">RAG</span>
+                <span class="tag">FastAPI</span><span class="tag">Kubernetes</span><span class="tag">MLflow</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- Cognifyz -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="timeline-dot-inner"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Research Intern — Data Science</h3>
+                  <p class="timeline-company">Cognifyz Technologies <span class="timeline-type">· Remote</span></p>
+                </div>
+                <time class="timeline-date" datetime="2023-12">Dec 2023 – Jan 2024</time>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Led <strong>end-to-end data analysis</strong> using Python and SQL with advanced preprocessing pipelines</li>
+                <li>Built <strong>predictive models</strong> for customer insights and interactive dashboards for data-driven decision-making</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">ML</span><span class="tag">Dashboards</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- i-Hub -->
+          <li class="timeline-item reveal-item">
+            <div class="timeline-dot" aria-hidden="true">
+              <div class="timeline-dot-inner"></div>
+            </div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Entrepreneur — i-Hub Innovation Grant Awardee</h3>
+                  <p class="timeline-company">i-Hub Gujarat (Govt. of Gujarat) <span class="timeline-type">· Hybrid</span></p>
+                </div>
+                <time class="timeline-date" datetime="2020-12">Dec 2020 – Apr 2021</time>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Secured <strong>₹2,56,000 grant</strong> from the i-Hub Mind to Market Innovation Challenge for developing a low-cost drip irrigation system</li>
+                <li>Addressed complex problem statements across diverse industries through applied innovation</li>
+              </ul>
+              <div class="timeline-tech">
+                <span class="tag">Entrepreneurship</span><span class="tag">Innovation</span><span class="tag">Grant Funded</span>
+              </div>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+         Agent 1: 3D tilt cards, horizontal scroll on mobile
+         Agent 3: High-signal projects first (Railways, RegressionNet)
+    ============================================================ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// PROJECTS</div>
+        <h2 id="projects-heading" class="section-heading reveal-item">Flagship Projects</h2>
+        <p class="section-sub reveal-item">Production-grade systems architected and deployed at real-world scale.</p>
+      </div>
+
+      <div class="projects-scroll-container" role="list" aria-label="Project cards">
+
+        <!-- Project 1: Railways -->
+        <article class="project-card glass-card tilt-card" role="listitem" id="project-railways">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-meta">
+            <span class="project-badge project-badge-live">🚂 Live · National Scale</span>
+            <span class="project-date">Jul 2026 – Present</span>
+          </div>
+          <h3 class="project-title">Hyperscale Wagon Vision Intelligence Platform</h3>
+          <p class="project-org">North Western Indian Railways × AiSPRY</p>
+          <p class="project-desc">
+            Enterprise-grade AI-powered computer vision platform for automated wagon damage detection
+            and intelligent inspection analytics across the Indian Railways network. Leverages distributed
+            inference pipelines and cloud-native architecture for national-scale deployment.
+          </p>
+          <div class="project-impact">
+            <div class="impact-item">
+              <span class="impact-value">National</span>
+              <span class="impact-label">Deployment Scale</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-value">YOLO</span>
+              <span class="impact-label">Real-time Inference</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-value">Distributed</span>
+              <span class="impact-label">Architecture</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span class="tag">Computer Vision</span><span class="tag">YOLO</span>
+            <span class="tag">Flask</span><span class="tag">React</span>
+            <span class="tag">Redis</span><span class="tag">MongoDB</span>
+            <span class="tag">Docker</span><span class="tag">MLOps</span>
+          </div>
+        </article>
+
+        <!-- Project 2: RegressionNet -->
+        <article class="project-card glass-card tilt-card" role="listitem" id="project-regressionnet">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-meta">
+            <span class="project-badge project-badge-challenge">🏆 Frontier Engineering Challenge 2026</span>
+            <span class="project-date">Aug 2026 – Present</span>
+          </div>
+          <h3 class="project-title">RegressionNet — Agentic Regression Testing</h3>
+          <p class="project-org">Frontier Engineering Challenge 2026</p>
+          <p class="project-desc">
+            End-to-end agentic regression-testing system using AI-generated tests, sandboxed execution,
+            mutation testing, and skeptic analysis. Iterative orchestration with trajectory recording
+            for reproducible evaluation of hidden regressions.
+          </p>
+          <div class="project-impact">
+            <div class="impact-item">
+              <span class="impact-value">61.1% → 100%</span>
+              <span class="impact-label">Detection Rate (RDR)</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-value">248</span>
+              <span class="impact-label">Tests Passing</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-value">36/36</span>
+              <span class="impact-label">Cases Detected</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span class="tag">Agentic AI</span><span class="tag">Python</span>
+            <span class="tag">Mutation Testing</span><span class="tag">Pass@K</span>
+            <span class="tag">Docker</span><span class="tag">pytest</span>
+          </div>
+        </article>
+
+        <!-- Project 3: RoadVision AI -->
+        <article class="project-card glass-card tilt-card" role="listitem" id="project-roadvision">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-meta">
+            <span class="project-badge project-badge-international">🌍 International Deployment</span>
+            <span class="project-date">Apr – Jun 2026</span>
+          </div>
+          <h3 class="project-title">RoadVision AI — Pavement Intelligence Platform</h3>
+          <p class="project-org">Oman Project × AiSPRY</p>
+          <p class="project-desc">
+            Deep learning-driven road marking semantics and pavement distress characterization for
+            autonomous transportation infrastructure assessment. Multi-country dataset covering USA,
+            Canada, UK, Dubai, Japan, and China.
+          </p>
+          <div class="project-impact">
+            <div class="impact-item">
+              <span class="impact-value">6 Countries</span>
+              <span class="impact-label">Training Data</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-value">MLOps</span>
+              <span class="impact-label">Full Pipeline</span>
+            </div>
+            <div class="impact-item">
+              <span class="impact-value">Published</span>
+              <span class="impact-label">Research Preprint</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span class="tag">CNN</span><span class="tag">Roboflow</span>
+            <span class="tag">TensorFlow</span><span class="tag">MLOps</span>
+            <span class="tag">Computer Vision</span>
+          </div>
+        </article>
+
+        <!-- Project 4: RAG Chatbot -->
+        <article class="project-card glass-card tilt-card" role="listitem" id="project-rag">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-meta">
+            <span class="project-badge project-badge-ai">🔍 LLMOps</span>
+            <span class="project-date">Jun 2026</span>
+          </div>
+          <h3 class="project-title">RAG Document Intelligence Chatbot</h3>
+          <p class="project-org">AiSPRY</p>
+          <p class="project-desc">
+            Enterprise RAG pipeline enabling semantic document Q&amp;A with LLMOps integration.
+            Supports any document format with hybrid retrieval and context-aware answer generation.
+          </p>
+          <div class="project-tech">
+            <span class="tag">RAG</span><span class="tag">LlamaIndex</span>
+            <span class="tag">Vector DB</span><span class="tag">LLMOps</span>
+            <span class="tag">FastAPI</span>
+          </div>
+        </article>
+
+        <!-- Project 5: Movie Recommender -->
+        <article class="project-card glass-card tilt-card" role="listitem" id="project-recommender">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-meta">
+            <span class="project-badge project-badge-ai">🎬 ML System</span>
+            <span class="project-date">Jul – Oct 2024</span>
+          </div>
+          <h3 class="project-title">Movie Recommender System</h3>
+          <p class="project-org">Cognifyz Technologies</p>
+          <p class="project-desc">
+            Content-based and collaborative filtering recommender system trained on TMDB dataset
+            (5,000+ rows). Implemented hybrid similarity scoring and real-time recommendation API.
+          </p>
+          <div class="project-tech">
+            <span class="tag">Machine Learning</span><span class="tag">TMDB</span>
+            <span class="tag">Recommender Systems</span><span class="tag">Python</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION
+    ============================================================ -->
+    <section id="education" aria-labelledby="education-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// EDUCATION</div>
+        <h2 id="education-heading" class="section-heading reveal-item">Academic Background</h2>
+
         <div class="edu-grid">
-          <div class="glass edu-card">
-            <h4 class="edu-degree">Diploma in Data Science &amp; Artificial Intelligence</h4>
-            <p class="edu-school">State University of New York (SUNY), Potsdam</p>
-            <p class="edu-date">Apr 2026 – Oct 2026</p>
-          </div>
-          <div class="glass edu-card">
-            <h4 class="edu-degree">MS Financial Engineering (Fellowship)</h4>
-            <p class="edu-school">WorldQuant University, Washington DC</p>
-            <p class="edu-date">Oct 2025 – Nov 2027</p>
-          </div>
-          <div class="glass edu-card">
-            <h4 class="edu-degree">MBA — Big Data &amp; Business Analytics</h4>
-            <p class="edu-school">Parul University</p>
-            <p class="edu-date">Jul 2022 – May 2024</p>
-          </div>
-          <div class="glass edu-card">
-            <h4 class="edu-degree">BBA — Business Administration (International Business)</h4>
-            <p class="edu-school">Parul University</p>
-            <p class="edu-date">Jul 2019 – Apr 2022</p>
-          </div>
+
+          <article class="edu-card glass-card reveal-item">
+            <div class="edu-icon" aria-hidden="true">🎓</div>
+            <div class="edu-body">
+              <h3 class="edu-degree">MS Financial Engineering <span class="edu-badge">Fellowship</span></h3>
+              <p class="edu-inst">WorldQuant University</p>
+              <time class="edu-date">Oct 2025 – Nov 2027</time>
+              <p class="edu-note">Selected for fellowship-based program in Financial Engineering, Quantitative Finance & Risk Analytics.</p>
+            </div>
+          </article>
+
+          <article class="edu-card glass-card reveal-item">
+            <div class="edu-icon" aria-hidden="true">📡</div>
+            <div class="edu-body">
+              <h3 class="edu-degree">Diploma, Data Science &amp; AI</h3>
+              <p class="edu-inst">SUNY Potsdam (USA)</p>
+              <time class="edu-date">Apr – Oct 2026</time>
+              <p class="edu-note">Agentic AI Development, Generative AI, advanced ML systems.</p>
+            </div>
+          </article>
+
+          <article class="edu-card glass-card reveal-item">
+            <div class="edu-icon" aria-hidden="true">🏛️</div>
+            <div class="edu-body">
+              <h3 class="edu-degree">Executive Education Certification</h3>
+              <p class="edu-inst">University of Maryland, Robert H. Smith School of Business</p>
+              <time class="edu-date">Jan – May 2026</time>
+            </div>
+          </article>
+
+          <article class="edu-card glass-card reveal-item">
+            <div class="edu-icon" aria-hidden="true">📊</div>
+            <div class="edu-body">
+              <h3 class="edu-degree">MBA — Big Data &amp; Business Analytics</h3>
+              <p class="edu-inst">Parul University</p>
+              <time class="edu-date">Jul 2022 – May 2024</time>
+              <p class="edu-note">Data analytics projects, case study competitions, business strategy & team presentations.</p>
+            </div>
+          </article>
+
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section experience" aria-labelledby="experience-heading">
-    <div class="container">
-      <h2 id="experience-heading" class="section-title">Experience</h2>
-      <div class="experience-timeline">
-
-        <article class="glass experience-card">
-          <div class="experience-header">
-            <div>
-              <h3 class="experience-role">Artificial Intelligence Engineer / Evaluation Specialist</h3>
-              <p class="experience-company">Handshake &middot; Remote</p>
-            </div>
-            <span class="experience-date">Jul 2026 – Present</span>
-          </div>
-          <ul class="experience-list">
-            <li>Engineered and hardened 50+ agentic AI evaluation benchmarks targeting autonomous reasoning, adversarial task design, and repository-level debugging across production LLM systems.</li>
-            <li>Architected Pass@K evaluation frameworks (Python, Git/GitHub, Docker, pytest, CI/CD), achieving ~1e-12 NRMSE on reference numerical validation while systematically eliminating exploitable solution shortcuts.</li>
-            <li>Built automated verifiers and reward-hacking detection logic, reducing false-positive pass rates and standardizing reproducible pipelines that cut manual QA review time by ~30%.</li>
-          </ul>
-          <div class="tech-stack">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Docker</span>
-            <span class="tech-tag">pytest</span>
-            <span class="tech-tag">CI/CD</span>
-            <span class="tech-tag">Agentic AI</span>
-            <span class="tech-tag">Evaluation Engineering</span>
-          </div>
-        </article>
-
-        <article class="glass experience-card">
-          <div class="experience-header">
-            <div>
-              <h3 class="experience-role">AI Research &amp; Engineering Intern</h3>
-              <p class="experience-company">AiSPRY &middot; Hyderabad, India</p>
-            </div>
-            <span class="experience-date">Apr 2026 – Present</span>
-          </div>
-          <ul class="experience-list">
-            <li>Architecting and deploying <strong>Wagon</strong> — a production computer vision platform for real-time wagon and rolling-stock inspection on Indian Railways (North Western Railway zone) — using YOLOv8/YOLOv11, React, and Flask, targeting sub-200ms per-frame inference latency at trackside edge nodes.</li>
-            <li>Engineered defect-detection pipelines over 10,000+ inspection images, reducing manual review workload by an estimated 40% through automated fault-flagging.</li>
-            <li>Built and productionized RAG pipelines (LangChain, LlamaIndex, ChromaDB, LangSmith, Groq LLMs), improving enterprise knowledge-retrieval relevance and response latency.</li>
-            <li>Operationalized MLOps/LLMOps practices across FastAPI, Docker, Kubernetes, and MLflow — model versioning, CI/CD, drift monitoring — for secure production deployment.</li>
-            <li>Authored BRDs, PRDs, and solution architecture documents that directly informed platform scope and deployment roadmap.</li>
-          </ul>
-          <div class="tech-stack">
-            <span class="tech-tag">YOLOv8</span>
-            <span class="tech-tag">YOLOv11</span>
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Flask</span>
-            <span class="tech-tag">LangChain</span>
-            <span class="tech-tag">ChromaDB</span>
-            <span class="tech-tag">Docker</span>
-            <span class="tech-tag">Kubernetes</span>
-            <span class="tech-tag">MLflow</span>
-          </div>
-        </article>
-
+    <!-- ============================================================
+         CERTIFICATIONS
+         Agent 1: Animated ticker + featured cert cards
+         Agent 3: Oracle + Anthropic certs are highest signal
+    ============================================================ -->
+    <section id="certifications" aria-labelledby="certs-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// CERTIFICATIONS</div>
+        <h2 id="certs-heading" class="section-heading reveal-item">63+ Credentials</h2>
+        <p class="section-sub reveal-item">Continuously validated expertise across AI, cloud, data science, and engineering.</p>
       </div>
-    </div>
-  </section>
 
-  <!-- AI ENGINEERING EXPERTISE -->
-  <section id="expertise" class="section expertise" aria-labelledby="expertise-heading">
-    <div class="container">
-      <h2 id="expertise-heading" class="section-title">Core Expertise</h2>
-      <div class="expertise-grid">
-        <div class="glass expertise-card">
-          <div class="expertise-icon" aria-hidden="true">&#x1F441;</div>
-          <h3 class="expertise-title">Computer Vision at Production Scale</h3>
-          <p class="expertise-desc">Real-time object detection, edge-optimized inference, and rigorous mAP benchmarking with state-of-the-art YOLO architectures deployed against operational SLAs.</p>
-          <div class="expertise-tags">
-            <span class="pill">YOLOv8</span>
-            <span class="pill">YOLOv11</span>
-            <span class="pill">OpenCV</span>
-            <span class="pill">Edge Inference</span>
-            <span class="pill">mAP Benchmarking</span>
-          </div>
-        </div>
-        <div class="glass expertise-card">
-          <div class="expertise-icon" aria-hidden="true">&#x1F4D1;</div>
-          <h3 class="expertise-title">Retrieval-Augmented Generation</h3>
-          <p class="expertise-desc">End-to-end RAG architecture with semantic embeddings, vector stores, and context-grounded generation engineered to minimize hallucination and maximize retrieval precision.</p>
-          <div class="expertise-tags">
-            <span class="pill">LangChain</span>
-            <span class="pill">ChromaDB</span>
-            <span class="pill">BGE Embeddings</span>
-            <span class="pill">Semantic Retrieval</span>
-            <span class="pill">Vector Search</span>
-          </div>
-        </div>
-        <div class="glass expertise-card">
-          <div class="expertise-icon" aria-hidden="true">&#x1F916;</div>
-          <h3 class="expertise-title">Agentic AI &amp; Evaluation Engineering</h3>
-          <p class="expertise-desc">Adversarial benchmark design, Pass@K evaluation frameworks, and reward-hacking detection for hardening autonomous, tool-calling LLM systems against exploitable shortcuts.</p>
-          <div class="expertise-tags">
-            <span class="pill">Multi-Agent Systems</span>
-            <span class="pill">Pass@K</span>
-            <span class="pill">MCP</span>
-            <span class="pill">Adversarial Evaluation</span>
-            <span class="pill">Prompt Engineering</span>
-          </div>
-        </div>
-        <div class="glass expertise-card">
-          <div class="expertise-icon" aria-hidden="true">&#x1F4C8;</div>
-          <h3 class="expertise-title">MLOps &amp; LLMOps</h3>
-          <p class="expertise-desc">Full-stack observability with LangSmith tracing, CI/CD-driven model versioning, drift monitoring, and containerized, GPU-accelerated deployment pipelines.</p>
-          <div class="expertise-tags">
-            <span class="pill">LangSmith</span>
-            <span class="pill">Docker</span>
-            <span class="pill">Kubernetes</span>
-            <span class="pill">MLflow</span>
-            <span class="pill">CI/CD</span>
-          </div>
+      <!-- Marquee ticker -->
+      <div class="cert-ticker-wrapper" aria-label="Certification organizations ticker" aria-hidden="true">
+        <div class="cert-ticker">
+          <span class="ticker-item">Oracle OCI ☁️</span>
+          <span class="ticker-item">Anthropic Claude 🤖</span>
+          <span class="ticker-item">Google 🔍</span>
+          <span class="ticker-item">DeepLearning.AI 🧠</span>
+          <span class="ticker-item">Hugging Face 🤗</span>
+          <span class="ticker-item">ISC² CISSP 🔐</span>
+          <span class="ticker-item">Microsoft Azure ☁️</span>
+          <span class="ticker-item">AWS 📦</span>
+          <span class="ticker-item">Cisco 🌐</span>
+          <span class="ticker-item">Deloitte 📊</span>
+          <span class="ticker-item">J.P. Morgan 💹</span>
+          <span class="ticker-item">BCG GenAI 💡</span>
+          <span class="ticker-item">Oracle OCI ☁️</span>
+          <span class="ticker-item">Anthropic Claude 🤖</span>
+          <span class="ticker-item">Google 🔍</span>
+          <span class="ticker-item">DeepLearning.AI 🧠</span>
+          <span class="ticker-item">Hugging Face 🤗</span>
+          <span class="ticker-item">ISC² CISSP 🔐</span>
+          <span class="ticker-item">Microsoft Azure ☁️</span>
+          <span class="ticker-item">AWS 📦</span>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="section projects" aria-labelledby="projects-heading">
-    <div class="container">
-      <h2 id="projects-heading" class="section-title">Projects</h2>
+      <div class="section-inner">
+        <div class="certs-featured-grid reveal-item">
 
-      <!-- PROJECT: WAGON -->
-      <article class="project-showcase" aria-labelledby="wagon-project-heading">
-        <h3 id="wagon-project-heading" class="project-title">
-          <span class="accent-underline">Wagon — Real-Time Railway Wagon Inspection System</span>
-        </h3>
-        <p class="project-desc">
-          Production computer vision system for automated wagon and rolling-stock defect detection, deployed for North Western Railway (Indian Railways). Live video streams are processed at trackside inspection points, with YOLOv8/YOLOv11 inference pipelines optimized to sub-200ms per-frame latency on edge hardware — enabling real-time fault flagging at full operational line speed. The system reduces manual visual-inspection workload by an estimated 40% while improving detection consistency across a 10,000+ image validation set. CI/CD-driven MLOps handles model versioning, automated retraining, and drift monitoring in production.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-tag">YOLOv8</span>
-          <span class="tech-tag">YOLOv11</span>
-          <span class="tech-tag">React</span>
-          <span class="tech-tag">Flask</span>
-          <span class="tech-tag">Docker</span>
-          <span class="tech-tag">Kubernetes</span>
-          <span class="tech-tag">MLflow</span>
-          <span class="tech-tag">Edge Inference</span>
-        </div>
-      </article>
-
-      <!-- PROJECT: ROAD INFRASTRUCTURE MONITORING -->
-      <article class="project-showcase" aria-labelledby="road-project-heading">
-        <h3 id="road-project-heading" class="project-title">
-          <span class="accent-underline">AI-Based Road Infrastructure Monitoring System</span>
-        </h3>
-        <div class="project-hero-row">
-          <div class="project-metrics">
-            <table class="metrics-table">
-              <caption class="sr-only">Model performance comparison</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Model</th>
-                  <th scope="col">Precision</th>
-                  <th scope="col">Recall</th>
-                  <th scope="col">F1</th>
-                  <th scope="col">mAP@50</th>
-                  <th scope="col">mAP@50-95</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">YOLOv11</th>
-                  <td><span class="metric-val" data-target="0.95" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.96" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.96" data-decimal="true">0</span></td>
-                  <td><span class="metric-val accent-cyan" data-target="0.98" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.81" data-decimal="true">0</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">YOLOv8</th>
-                  <td><span class="metric-val" data-target="0.92" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.93" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.93" data-decimal="true">0</span></td>
-                  <td><span class="metric-val accent-cyan" data-target="0.96" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.78" data-decimal="true">0</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">YOLOv8-RDD</th>
-                  <td><span class="metric-val" data-target="0.89" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.90" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.90" data-decimal="true">0</span></td>
-                  <td><span class="metric-val accent-cyan" data-target="0.94" data-decimal="true">0</span></td>
-                  <td><span class="metric-val" data-target="0.74" data-decimal="true">0</span></td>
-                </tr>
-              </tbody>
-            </table>
-            <div class="dataset-badge">
-              <span class="badge-icon" aria-hidden="true">&#x1F30F;</span>
-              <span>7 International Datasets: &#x1F1FA;&#x1F1F8; USA, &#x1F1E8;&#x1F1E6; Canada, &#x1F1EC;&#x1F1E7; UK, &#x1F1E6;&#x1F1EA; Dubai, &#x1F1EF;&#x1F1F5; Japan, &#x1F1E8;&#x1F1F3; China</span>
+          <article class="cert-card glass-card" aria-label="Oracle Cloud Infrastructure Architect Associate">
+            <div class="cert-logo oracle-logo" aria-hidden="true">ORACLE</div>
+            <div class="cert-body">
+              <h3 class="cert-name">OCI Architect Associate</h3>
+              <p class="cert-issuer">Oracle · Issued Aug 2026</p>
+              <p class="cert-id">1Z0-1072-26 · Expires Aug 2028</p>
             </div>
-          </div>
+            <div class="cert-ribbon" aria-hidden="true">Certified</div>
+          </article>
 
-          <div class="project-arch">
-            <h4 class="arch-title">Pipeline Architecture</h4>
-            <div class="pipeline">
-              <div class="pipeline-step"><span class="step-label">Video Input</span></div>
-              <div class="pipeline-arrow" aria-hidden="true">&#x2192;</div>
-              <div class="pipeline-step"><span class="step-label">Preprocessing</span></div>
-              <div class="pipeline-arrow" aria-hidden="true">&#x2192;</div>
-              <div class="pipeline-step"><span class="step-label">Detection (YOLO)</span></div>
-              <div class="pipeline-arrow" aria-hidden="true">&#x2192;</div>
-              <div class="pipeline-step"><span class="step-label">Post-Processing</span></div>
-              <div class="pipeline-arrow" aria-hidden="true">&#x2192;</div>
-              <div class="pipeline-step"><span class="step-label">Streamlit</span></div>
-              <div class="pipeline-arrow" aria-hidden="true">&#x2192;</div>
-              <div class="pipeline-step"><span class="step-label">Docker</span></div>
+          <article class="cert-card glass-card" aria-label="Oracle AI Vector Search Certified Professional">
+            <div class="cert-logo oracle-logo" aria-hidden="true">ORACLE</div>
+            <div class="cert-body">
+              <h3 class="cert-name">AI Vector Search Professional</h3>
+              <p class="cert-issuer">Oracle University</p>
             </div>
-          </div>
-        </div>
+            <div class="cert-ribbon" aria-hidden="true">Professional</div>
+          </article>
 
-        <p class="project-desc">
-          Architected a multi-stage computer vision pipeline using YOLOv8, YOLOv11, and YOLOv8-RDD for detecting lane markings, zebra crossings, stop lines, directional arrows, potholes, and road cracks. Achieved YOLOv11 mAP@50 of 0.98 across 7 international datasets, outperforming baseline architectures by a measurable margin. Integrated Streamlit for real-time inference with frame-level analytics and class-frequency aggregation, containerized end-to-end with Docker for cross-platform deployment.
+          <article class="cert-card glass-card" aria-label="Oracle Generative AI Professional">
+            <div class="cert-logo oracle-logo" aria-hidden="true">ORACLE</div>
+            <div class="cert-body">
+              <h3 class="cert-name">OCI 2025 Generative AI Professional</h3>
+              <p class="cert-issuer">Oracle University</p>
+            </div>
+            <div class="cert-ribbon" aria-hidden="true">Professional</div>
+          </article>
+
+          <article class="cert-card glass-card" aria-label="Anthropic Claude Academy">
+            <div class="cert-logo anthropic-logo" aria-hidden="true">ANTHROPIC</div>
+            <div class="cert-body">
+              <h3 class="cert-name">Claude Academy: MCP Advanced Topics</h3>
+              <p class="cert-issuer">Anthropic · Aug 2026</p>
+            </div>
+            <div class="cert-ribbon" aria-hidden="true">Advanced</div>
+          </article>
+
+          <article class="cert-card glass-card" aria-label="ISC2 CISSP">
+            <div class="cert-logo isc2-logo" aria-hidden="true">ISC²</div>
+            <div class="cert-body">
+              <h3 class="cert-name">CISSP Security Certification</h3>
+              <p class="cert-issuer">ISC² · Aug 2026</p>
+            </div>
+            <div class="cert-ribbon" aria-hidden="true">Security</div>
+          </article>
+
+          <article class="cert-card glass-card" aria-label="DeepLearning.AI CNN">
+            <div class="cert-logo deeplearning-logo" aria-hidden="true">DL.AI</div>
+            <div class="cert-body">
+              <h3 class="cert-name">Convolutional Neural Networks</h3>
+              <p class="cert-issuer">DeepLearning.AI · May 2026</p>
+            </div>
+            <div class="cert-ribbon" aria-hidden="true">Deep Learning</div>
+          </article>
+
+          <article class="cert-card glass-card" aria-label="Hugging Face AI Agents">
+            <div class="cert-logo hf-logo" aria-hidden="true">🤗 HF</div>
+            <div class="cert-body">
+              <h3 class="cert-name">AI Agents Fundamentals</h3>
+              <p class="cert-issuer">Hugging Face · Aug 2026</p>
+            </div>
+            <div class="cert-ribbon" aria-hidden="true">Agents</div>
+          </article>
+
+          <article class="cert-card glass-card" aria-label="Google Gemini Certified">
+            <div class="cert-logo google-logo" aria-hidden="true">GOOGLE</div>
+            <div class="cert-body">
+              <h3 class="cert-name">Gemini Certified University Student</h3>
+              <p class="cert-issuer">Google · Oct 2025 – 2028</p>
+            </div>
+            <div class="cert-ribbon" aria-hidden="true">Google</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESEARCH PUBLICATIONS
+    ============================================================ -->
+    <section id="research" aria-labelledby="research-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// RESEARCH</div>
+        <h2 id="research-heading" class="section-heading reveal-item">Publications</h2>
+
+        <div class="research-grid">
+
+          <article class="research-card glass-card reveal-item">
+            <div class="research-meta">
+              <span class="research-badge">Preprint · Jul 2026</span>
+              <span class="research-venue">OSF / MetaArXiv</span>
+            </div>
+            <h3 class="research-title">
+              Architecting a Paradigm of Computational Intelligence for Autonomous Transportation Infrastructure Assessment Through Next-Generation Deep Learning
+            </h3>
+            <p class="research-desc">
+              A computationally orchestrated deep learning framework redefining intelligent transportation infrastructure assessment through autonomous road marking semantics and pavement distress characterization.
+            </p>
+          </article>
+
+          <article class="research-card glass-card reveal-item">
+            <div class="research-meta">
+              <span class="research-badge">Published · Apr 2024</span>
+              <span class="research-venue">IRJMETS Vol. 06, Issue 04</span>
+            </div>
+            <h3 class="research-title">
+              Deciphering the Interplay Between Social Media Engagement, Consumer Psychology, and Purchasing Decisions
+            </h3>
+            <p class="research-desc">
+              Published in the International Research Journal of Modernization in Engineering, Technology, and Science. Co-authored with Govardhan Reddy.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         Agent 2: Semantic form with proper ARIA, labels, action
+    ============================================================ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-inner">
+        <div class="section-label reveal-item">// CONTACT</div>
+        <h2 id="contact-heading" class="section-heading reveal-item">Let's Build<br/>Something Intelligent</h2>
+        <p class="section-sub reveal-item">
+          Open to AI engineering roles, research collaborations, and consulting engagements.
+          Specializing in Agentic AI, RAG systems, and production ML architectures.
         </p>
 
-        <div class="tech-stack">
-          <span class="tech-tag">YOLOv8</span>
-          <span class="tech-tag">YOLOv11</span>
-          <span class="tech-tag">OpenCV</span>
-          <span class="tech-tag">Streamlit</span>
-          <span class="tech-tag">Docker</span>
-          <span class="tech-tag">NumPy</span>
-          <span class="tech-tag">Pandas</span>
-        </div>
-
-        <a href="https://github.com/VamshiKrishnaMacha/Intelligent-Road-Infrastructure-Assessment-Using-YOLO" class="btn btn-primary project-btn" target="_blank" rel="noopener noreferrer">
-          View on GitHub
-        </a>
-      </article>
-
-      <!-- PROJECT: RAG PDF CHATBOT -->
-      <article class="project-showcase" aria-labelledby="rag-project-heading">
-        <h3 id="rag-project-heading" class="project-title">
-          <span class="accent-underline">RAG-Based Enterprise Knowledge Assistant with LLMOps Monitoring</span>
-        </h3>
-
-        <div class="rag-architecture">
-          <div class="rag-layer">
-            <div class="glass rag-card">
-              <div class="rag-layer-num">1</div>
-              <h4 class="rag-layer-title">Document Ingestion</h4>
-              <div class="rag-flow">
-                <span class="rag-node">PDF</span>
-                <span class="rag-arrow" aria-hidden="true">&#x2192;</span>
-                <span class="rag-node">PyPDFLoader</span>
-                <span class="rag-arrow" aria-hidden="true">&#x2192;</span>
-                <span class="rag-node">CharacterTextSplitter</span>
+        <div class="contact-grid reveal-item">
+          <div class="contact-info">
+            <a href="https://linkedin.com/in/vamshi-krishna-macha-56b9181b4" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-linkedin">
+              <div class="contact-link-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
               </div>
-              <p class="rag-detail">Chunk size 2000, overlap 400</p>
-            </div>
-            <div class="rag-connector" aria-hidden="true">
-              <svg viewBox="0 0 40 60" class="connector-svg"><path d="M20 0 L20 60" stroke="url(#grad1)" stroke-width="2" marker-end="url(#arrow)"></path><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#00f0ff;stop-opacity:1" /><stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" /></linearGradient><marker id="arrow" markerWidth="10" markerHeight="7" refX="5" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#a855f7" /></marker></defs></svg>
-            </div>
-          </div>
-
-          <div class="rag-layer">
-            <div class="glass rag-card">
-              <div class="rag-layer-num">2</div>
-              <h4 class="rag-layer-title">Semantic Retrieval</h4>
-              <div class="rag-flow">
-                <span class="rag-node">BGE Embeddings</span>
-                <span class="rag-arrow" aria-hidden="true">&#x2192;</span>
-                <span class="rag-node">ChromaDB</span>
-                <span class="rag-arrow" aria-hidden="true">&#x2192;</span>
-                <span class="rag-node">Similarity Search</span>
+              <div>
+                <span class="contact-link-label">LinkedIn</span>
+                <span class="contact-link-value">vamshi-krishna-macha</span>
               </div>
-            </div>
-            <div class="rag-connector" aria-hidden="true">
-              <svg viewBox="0 0 40 60" class="connector-svg"><path d="M20 0 L20 60" stroke="url(#grad2)" stroke-width="2" marker-end="url(#arrow)"></path><defs><linearGradient id="grad2" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#a855f7;stop-opacity:1" /><stop offset="100%" style="stop-color:#00ff88;stop-opacity:1" /></linearGradient></defs></svg>
-            </div>
-          </div>
+            </a>
 
-          <div class="rag-layer">
-            <div class="glass rag-card">
-              <div class="rag-layer-num">3</div>
-              <h4 class="rag-layer-title">Response Generation</h4>
-              <div class="rag-flow">
-                <span class="rag-node">Groq Llama 3.3 70B</span>
-                <span class="rag-arrow" aria-hidden="true">&#x2192;</span>
-                <span class="rag-node">Context-Anchored Response</span>
+            <a href="https://github.com/vamshikrishnamacha" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-github">
+              <div class="contact-link-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
               </div>
-            </div>
-            <div class="rag-connector" aria-hidden="true">
-              <svg viewBox="0 0 40 60" class="connector-svg"><path d="M20 0 L20 60" stroke="url(#grad3)" stroke-width="2" marker-end="url(#arrow)"></path><defs><linearGradient id="grad3" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" /><stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" /></linearGradient></defs></svg>
-            </div>
-          </div>
-
-          <div class="rag-layer">
-            <div class="glass rag-card">
-              <div class="rag-layer-num">4</div>
-              <h4 class="rag-layer-title">LLMOps Monitoring</h4>
-              <div class="rag-flow">
-                <span class="rag-node">LangSmith Tracing</span>
-                <span class="rag-arrow" aria-hidden="true">&#x2192;</span>
-                <span class="rag-node">Latency &middot; Prompt &middot; Retrieval</span>
+              <div>
+                <span class="contact-link-label">GitHub</span>
+                <span class="contact-link-value">vamshikrishnamacha</span>
               </div>
+            </a>
+          </div>
+
+          <form class="contact-form glass-card" id="contact-form" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="Your name" required autocomplete="name" />
             </div>
-          </div>
-        </div>
-
-        <div class="rag-highlights">
-          <span class="highlight-pill">Groq Llama 3.3 70B</span>
-          <span class="highlight-pill">BGE Vector Search</span>
-          <span class="highlight-pill">LangSmith Observability</span>
-        </div>
-
-        <p class="project-desc">
-          Production RAG system delivering grounded, low-hallucination Q&amp;A over enterprise document corpora. Built on a modular 4-layer architecture: Document Ingestion (PyPDFLoader + CharacterTextSplitter), Semantic Retrieval (HuggingFace BGE + ChromaDB), Response Generation (Groq Llama 3.3 70B), and LLMOps Monitoring (LangSmith tracing, prompt inspection, latency analysis, retrieval monitoring) — instituted for continuous evaluation in production.
-        </p>
-
-        <div class="tech-stack">
-          <span class="tech-tag">LangChain</span>
-          <span class="tech-tag">ChromaDB</span>
-          <span class="tech-tag">Groq</span>
-          <span class="tech-tag">HuggingFace</span>
-          <span class="tech-tag">LangSmith</span>
-          <span class="tech-tag">Streamlit</span>
-        </div>
-
-        <a href="https://github.com/VamshiKrishnaMacha/rag-llmops-pdf-chatbot" class="btn btn-primary project-btn" target="_blank" rel="noopener noreferrer">
-          View on GitHub
-        </a>
-      </article>
-    </div>
-  </section>
-
-  <!-- RESEARCH & PUBLICATIONS -->
-  <section id="research" class="section research" aria-labelledby="research-heading">
-    <div class="container">
-      <h2 id="research-heading" class="section-title">Research &amp; Publications</h2>
-      <div class="research-grid">
-        <article class="glass pub-card">
-          <div class="pub-header">
-            <span class="pub-badge">Research Preprint</span>
-            <span class="pub-year">2026</span>
-          </div>
-          <h3 class="pub-title">Architecting a Paradigm of Computational Intelligence for Autonomous Transportation Infrastructure Assessment Through Next-Generation Deep Learning Driven Road Marking and Pavement Distress Analytics</h3>
-          <p class="pub-venue">Research Preprint, 2026</p>
-          <p class="pub-abstract">Comparative evaluation of deep learning architectures (YOLOv8, YOLOv11) for intelligent transportation infrastructure monitoring, achieving mAP@50 of 0.98 across 7 international datasets spanning the USA, Canada, UK, Dubai, Japan, and China.</p>
-          <div class="pub-keywords">
-            <span class="keyword">Computer Vision</span>
-            <span class="keyword">Intelligent Transportation</span>
-            <span class="keyword">Deep Learning</span>
-          </div>
-        </article>
-
-        <article class="glass pub-card">
-          <div class="pub-header">
-            <span class="pub-badge pub-badge--published">Published</span>
-            <span class="pub-year">2024</span>
-          </div>
-          <h3 class="pub-title">Deciphering the Interplay Between Social Media Engagement, Consumer Psychology, and Purchasing Decisions</h3>
-          <p class="pub-venue">IRJMETS International Research Journal, April 2024</p>
-          <p class="pub-abstract">Analytical study examining how social media engagement patterns influence consumer purchasing decisions and brand perception in digital markets.</p>
-          <div class="pub-keywords">
-            <span class="keyword">Business Analytics</span>
-            <span class="keyword">Consumer Psychology</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CERTIFICATIONS -->
-  <section id="certs" class="section certs" aria-labelledby="certs-heading">
-    <div class="container">
-      <h2 id="certs-heading" class="section-title">Certifications</h2>
-      <div class="certs-grid">
-        <div class="glass cert-card cert-card--oracle">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x2605;</div>
-          <h3 class="cert-name">Oracle Cloud Infrastructure Architect Associate</h3>
-          <p class="cert-issuer">Oracle University</p>
-          <p class="cert-year">2026</p>
-        </div>
-        <div class="glass cert-card cert-card--oracle">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x2605;</div>
-          <h3 class="cert-name">Oracle Generative AI Professional</h3>
-          <p class="cert-issuer">Oracle University</p>
-          <p class="cert-year">2025</p>
-        </div>
-        <div class="glass cert-card cert-card--oracle">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x2605;</div>
-          <h3 class="cert-name">Oracle AI Vector Search Professional</h3>
-          <p class="cert-issuer">Oracle University</p>
-          <p class="cert-year">2025</p>
-        </div>
-        <div class="glass cert-card cert-card--oracle">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x2605;</div>
-          <h3 class="cert-name">Oracle Data Science Professional</h3>
-          <p class="cert-issuer">Oracle University</p>
-          <p class="cert-year">2025</p>
-        </div>
-        <div class="glass cert-card cert-card--deeplearning">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x1F5FA;</div>
-          <h3 class="cert-name">Convolutional Neural Networks</h3>
-          <p class="cert-issuer">DeepLearning.AI</p>
-          <p class="cert-year">2026</p>
-        </div>
-        <div class="glass cert-card cert-card--google">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x1F393;</div>
-          <h3 class="cert-name">Gemini Certified University Student</h3>
-          <p class="cert-issuer">Google</p>
-          <p class="cert-year">2025</p>
-        </div>
-        <div class="glass cert-card cert-card--microsoft">
-          <div class="cert-accent" aria-hidden="true"></div>
-          <div class="cert-icon" aria-hidden="true">&#x1F4BB;</div>
-          <h3 class="cert-name">Career Essentials in Generative AI</h3>
-          <p class="cert-issuer">Microsoft &amp; LinkedIn</p>
-          <p class="cert-year">2024</p>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary" id="form-submit-btn">Send Message</button>
+          </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TECHNICAL SKILLS -->
-  <section id="skills" class="section skills" aria-labelledby="skills-heading">
-    <div class="container">
-      <h2 id="skills-heading" class="section-title">Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="glass skill-group">
-          <h3 class="skill-category">AI / ML / Generative AI</h3>
-          <div class="skill-pills">
-            <span class="skill-pill skill-pill--ai">Agentic AI</span>
-            <span class="skill-pill skill-pill--ai">Generative AI</span>
-            <span class="skill-pill skill-pill--ai">RAG</span>
-            <span class="skill-pill skill-pill--ai">LLMs</span>
-            <span class="skill-pill skill-pill--ai">LLMOps</span>
-            <span class="skill-pill skill-pill--ai">Computer Vision</span>
-            <span class="skill-pill skill-pill--ai">Deep Learning</span>
-            <span class="skill-pill skill-pill--ai">CNN</span>
-            <span class="skill-pill skill-pill--ai">YOLOv8</span>
-            <span class="skill-pill skill-pill--ai">YOLOv11</span>
-            <span class="skill-pill skill-pill--ai">Prompt Engineering</span>
-            <span class="skill-pill skill-pill--ai">Vector Search</span>
-            <span class="skill-pill skill-pill--ai">Evaluation Engineering</span>
-            <span class="skill-pill skill-pill--ai">Pass@K</span>
-          </div>
-        </div>
-        <div class="glass skill-group">
-          <h3 class="skill-category">Frameworks &amp; Tools</h3>
-          <div class="skill-pills">
-            <span class="skill-pill skill-pill--framework">LangChain</span>
-            <span class="skill-pill skill-pill--framework">LlamaIndex</span>
-            <span class="skill-pill skill-pill--framework">ChromaDB</span>
-            <span class="skill-pill skill-pill--framework">LangSmith</span>
-            <span class="skill-pill skill-pill--framework">HuggingFace</span>
-            <span class="skill-pill skill-pill--framework">Groq</span>
-            <span class="skill-pill skill-pill--framework">FastAPI</span>
-            <span class="skill-pill skill-pill--framework">Streamlit</span>
-            <span class="skill-pill skill-pill--framework">Roboflow</span>
-            <span class="skill-pill skill-pill--framework">OpenCV</span>
-            <span class="skill-pill skill-pill--framework">Ultralytics</span>
-          </div>
-        </div>
-        <div class="glass skill-group">
-          <h3 class="skill-category">Data Engineering</h3>
-          <div class="skill-pills">
-            <span class="skill-pill skill-pill--data">Databricks</span>
-            <span class="skill-pill skill-pill--data">Azure Data Factory</span>
-            <span class="skill-pill skill-pill--data">Apache Spark</span>
-            <span class="skill-pill skill-pill--data">Apache Airflow</span>
-            <span class="skill-pill skill-pill--data">Delta Lake</span>
-            <span class="skill-pill skill-pill--data">Snowflake</span>
-            <span class="skill-pill skill-pill--data">ETL/ELT</span>
-          </div>
-        </div>
-        <div class="glass skill-group">
-          <h3 class="skill-category">Programming &amp; Analytics</h3>
-          <div class="skill-pills">
-            <span class="skill-pill skill-pill--prog">Python</span>
-            <span class="skill-pill skill-pill--prog">SQL</span>
-            <span class="skill-pill skill-pill--prog">NumPy</span>
-            <span class="skill-pill skill-pill--prog">Pandas</span>
-            <span class="skill-pill skill-pill--prog">Power BI</span>
-            <span class="skill-pill skill-pill--prog">Tableau</span>
-            <span class="skill-pill skill-pill--prog">Excel</span>
-          </div>
-        </div>
-        <div class="glass skill-group">
-          <h3 class="skill-category">Cloud &amp; Infrastructure</h3>
-          <div class="skill-pills">
-            <span class="skill-pill skill-pill--cloud">Azure</span>
-            <span class="skill-pill skill-pill--cloud">AWS</span>
-            <span class="skill-pill skill-pill--cloud">OCI</span>
-            <span class="skill-pill skill-pill--cloud">Docker</span>
-            <span class="skill-pill skill-pill--cloud">Kubernetes</span>
-            <span class="skill-pill skill-pill--cloud">MLflow</span>
-            <span class="skill-pill skill-pill--cloud">CI/CD</span>
-            <span class="skill-pill skill-pill--cloud">MCP</span>
-          </div>
-        </div>
-        <div class="glass skill-group">
-          <h3 class="skill-category">Computer Vision</h3>
-          <div class="skill-pills">
-            <span class="skill-pill skill-pill--cv">YOLOv8</span>
-            <span class="skill-pill skill-pill--cv">YOLOv11</span>
-            <span class="skill-pill skill-pill--cv">OpenCV</span>
-            <span class="skill-pill skill-pill--cv">Pillow</span>
-            <span class="skill-pill skill-pill--cv">Roboflow</span>
-            <span class="skill-pill skill-pill--cv">Ultralytics</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  </main>
 
-  <!-- AWARDS -->
-  <section id="awards" class="section awards" aria-labelledby="awards-heading">
-    <div class="container">
-      <h2 id="awards-heading" class="section-title">Awards</h2>
-      <div class="awards-grid">
-        <div class="glass award-card">
-          <div class="award-topbar"></div>
-          <div class="award-icon" aria-hidden="true">&#x1F3C6;</div>
-          <h3 class="award-title">i-Hub Innovation Challenge Grant Awardee</h3>
-          <p class="award-amount">&#x20B9;2,56,000</p>
-          <p class="award-org">i-Hub Gujarat</p>
-          <p class="award-year">2021</p>
-        </div>
-        <div class="glass award-card">
-          <div class="award-topbar"></div>
-          <div class="award-icon" aria-hidden="true">&#x1F396;</div>
-          <h3 class="award-title">Global Finance Trainee Honoree</h3>
-          <p class="award-amount">Honoree</p>
-          <p class="award-org">Ureka Education Group, France</p>
-          <p class="award-year">2020</p>
-        </div>
-        <div class="glass award-card">
-          <div class="award-topbar"></div>
-          <div class="award-icon" aria-hidden="true">&#x1F3C5;</div>
-          <h3 class="award-title">Gold Medal, National Science Olympiad</h3>
-          <p class="award-amount">Gold Medal</p>
-          <p class="award-org">Science Olympiad Foundation</p>
-          <p class="award-year">2012</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section contact" aria-labelledby="contact-heading">
-    <div class="container">
-      <h2 id="contact-heading" class="section-title contact-heading">Let's Build the Future of AI</h2>
-      <p class="contact-subtext">Open to AI Engineering, Computer Vision, RAG, Agentic AI Evaluation, and LLMOps roles</p>
-
-      <div class="contact-grid">
-        <a href="mailto:vamshikrishnamacha1358@gmail.com" class="glass contact-card">
-          <span class="contact-icon" aria-hidden="true">&#x2709;</span>
-          <span class="contact-label">Email</span>
-          <span class="contact-value">vamshikrishnamacha1358@gmail.com</span>
-        </a>
-        <div class="glass contact-card">
-          <span class="contact-icon" aria-hidden="true">&#x2706;</span>
-          <span class="contact-label">Phone</span>
-          <span class="contact-value">+91 7993610145</span>
-        </div>
-        <div class="glass contact-card">
-          <span class="contact-icon" aria-hidden="true">&#x1F4CD;</span>
-          <span class="contact-label">Location</span>
-          <span class="contact-value">Hyderabad, India &middot; Remote &middot; Hybrid &middot; Relocation OK</span>
-        </div>
-        <a href="https://www.linkedin.com/in/vamshi-krishna-macha-56b9181b4/" class="glass contact-card" target="_blank" rel="noopener noreferrer">
-          <span class="contact-icon" aria-hidden="true">&#x1F4BC;</span>
-          <span class="contact-label">LinkedIn</span>
-          <span class="contact-value">linkedin.com/in/vamshi-krishna-macha</span>
-        </a>
-        <a href="https://github.com/VamshiKrishnaMacha" class="glass contact-card" target="_blank" rel="noopener noreferrer">
-          <span class="contact-icon" aria-hidden="true">&#x1F4BB;</span>
-          <span class="contact-label">GitHub</span>
-          <span class="contact-value">github.com/VamshiKrishnaMacha</span>
-        </a>
-        <a href="https://www.kaggle.com/vamshikrishnamacha" class="glass contact-card" target="_blank" rel="noopener noreferrer">
-          <span class="contact-icon" aria-hidden="true">&#x1F4CA;</span>
-          <span class="contact-label">Kaggle</span>
-          <span class="contact-value">kaggle.com/vamshikrishnamacha</span>
-        </a>
-      </div>
-
-      <div class="contact-cta">
-        <a href="mailto:vamshikrishnamacha1358@gmail.com?subject=AI%20Engineering%20Opportunity" class="btn btn-primary btn-large">Contact for Opportunities</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <p class="footer-text">&copy; 2026 Vamshi Krishna Macha &middot; Built with precision for production AI</p>
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-brand">
+        <span class="logo-bracket">&lt;</span>VKM<span class="logo-bracket">/&gt;</span>
+      </p>
+      <p class="footer-copy">
+        © 2026 Vamshi Krishna Macha · AI Engineer &amp; Architect
+      </p>
+      <p class="footer-links">
+        <a href="https://linkedin.com/in/vamshi-krishna-macha-56b9181b4" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/vamshikrishnamacha" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="assets/js/script.js" defer></script>
+  <script src="script.js"></script>
 </body>
 </html>
