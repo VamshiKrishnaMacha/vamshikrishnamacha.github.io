@@ -1,0 +1,45 @@
+:root[data-theme="light"] { --accent: #2d74bd; }
+:root[data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #080e23;
+  --panel: #101934;
+  --text: #f0f2ff;
+  --muted: #b1b9d8;
+  --line: #303c63;
+  --blue: #bac8ff;
+  --accent: #9aaafe;
+}
+:root[data-theme="studio"] {
+  color-scheme: light;
+  --bg: #f5eee3;
+  --panel: #fdf8f1;
+  --text: #272420;
+  --muted: #645e56;
+  --line: #d5c3b1;
+  --blue: #205472;
+  --accent: #8b552a;
+}
+
+.appearance-select {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-width: 7rem;
+  color: var(--text);
+}
+.appearance-select > svg { position: absolute; left: .7rem; pointer-events: none; color: var(--blue); }
+.appearance-select select {
+  width: 100%;
+  min-height: 42px;
+  padding: .38rem .5rem .38rem 1.95rem;
+  border: 1px solid var(--line);
+  border-radius: .42rem;
+  background: var(--panel);
+  color: var(--text);
+  font-size: .84rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.appearance-select select:hover { border-color: var(--accent); }
+.case-nav { display: flex; justify-content: space-between; align-items: center; gap: .8rem; }
