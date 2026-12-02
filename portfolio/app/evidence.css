@@ -1,0 +1,147 @@
+.evidence-grid {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.evidence-grid[data-layout="overview"] {
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+}
+
+.evidence-grid[data-layout="overview"] [data-series="regressionnet"] {
+  grid-row: span 2;
+}
+
+.evidence-panel {
+  --evidence-color: color-mix(in srgb, var(--evidence-hue) 40%, var(--text));
+  --evidence-fill: color-mix(in srgb, var(--evidence-hue) 82%, var(--text));
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(1.1rem, 2.8vw, 2.15rem);
+  border: 1px solid var(--line);
+  border-top-color: var(--evidence-color);
+  border-radius: .6rem;
+  background: radial-gradient(ellipse at 95% 0%, color-mix(in srgb, var(--evidence-hue) 11%, transparent), transparent 64%), var(--bg);
+}
+
+.evidence-panel[data-series="regressionnet"] { --evidence-hue: #45d5a4; }
+.evidence-panel[data-series="roadvision"] { --evidence-hue: #64bdf7; }
+.evidence-panel[data-series="handshake-eval"] { --evidence-hue: #a999f0; }
+
+.evidence-title {
+  color: var(--text);
+  font-size: clamp(1.25rem, 2.45vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -.045em;
+  line-height: 1.12;
+}
+
+.evidence-context,
+.evidence-source,
+.evidence-reading small {
+  color: var(--muted);
+  font-size: .87rem;
+}
+
+.evidence-context { margin-top: .45rem; }
+.evidence-source { margin-top: auto; padding-top: 1.25rem; }
+
+.evidence-comparison,
+.evidence-datasets {
+  display: grid;
+  gap: .9rem;
+  margin: 1.1rem 0 0;
+}
+
+.evidence-comparison figcaption,
+.evidence-reading > div > span {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.evidence-reading > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .8rem;
+}
+
+.evidence-reading small { display: block; font-weight: 400; }
+
+.evidence-reading strong,
+.evidence-counts dd {
+  color: var(--evidence-color);
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  letter-spacing: -.045em;
+  line-height: 1;
+}
+
+.evidence-reading strong { font-size: clamp(1.35rem, 3.1vw, 2.55rem); }
+.evidence-datasets .evidence-reading strong { font-size: clamp(1.25rem, 2.4vw, 1.95rem); }
+
+.evidence-reading meter {
+  display: block;
+  width: 100%;
+  height: .42rem;
+  margin-top: .5rem;
+  appearance: none;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--line);
+}
+
+.evidence-reading meter::-webkit-meter-bar { border: 0; background: var(--line); }
+.evidence-reading meter::-webkit-meter-optimum-value { border-radius: 1rem; background: var(--evidence-fill); }
+.evidence-reading meter::-moz-meter-bar { border-radius: 1rem; background: var(--evidence-fill); }
+.evidence-comparison .evidence-reading:first-of-type { --evidence-fill: color-mix(in srgb, var(--evidence-hue) 36%, var(--muted)); }
+
+.evidence-counts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+  margin-top: clamp(1.3rem, 3vw, 2.25rem);
+}
+
+.evidence-counts > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: start;
+  gap: .45rem;
+  min-width: 0;
+  padding: .85rem 0 .25rem;
+  border-top: 1px solid var(--line);
+}
+
+.evidence-counts dt { color: var(--muted); font-size: .89rem; }
+.evidence-counts dd { margin: 0; font-size: clamp(1.7rem, 4vw, 3.05rem); }
+.evidence-counts-single { grid-template-columns: minmax(0, 1fr); margin-top: .95rem; }
+.evidence-counts-single > div { padding-top: 0; border: 0; }
+.evidence-counts-single dd sup { font-size: .61em; }
+
+.evidence-grid[data-layout="case-study"] [data-series="regressionnet"] {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  column-gap: clamp(1rem, 4vw, 3rem);
+}
+
+.evidence-grid[data-layout="case-study"] [data-series="regressionnet"] :is(.evidence-title, .evidence-context, .evidence-source) {
+  grid-column: 1 / -1;
+}
+
+.evidence-grid[data-layout="case-study"] .evidence-datasets {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 4vw, 3rem);
+}
+
+@media (max-width: 740px) {
+  .evidence-grid[data-layout="overview"],
+  .evidence-grid[data-layout="case-study"] [data-series="regressionnet"],
+  .evidence-grid[data-layout="case-study"] .evidence-datasets {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .evidence-grid[data-layout="overview"] [data-series="regressionnet"] { grid-row: auto; }
+}

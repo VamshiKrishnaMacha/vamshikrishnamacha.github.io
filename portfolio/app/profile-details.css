@@ -1,0 +1,118 @@
+.profile-details {
+  border-top: 1px solid var(--line);
+}
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+  gap: clamp(2.25rem, 7vw, 7rem);
+}
+.profile-details .section-intro {
+  margin-bottom: clamp(1rem, 3vw, 2rem);
+}
+.language-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1rem, 3vw, 2.75rem);
+}
+.language-list > div {
+  border-top: 1px solid var(--line);
+  padding: .9rem 0;
+}
+.language-list dt {
+  font-size: 1.02rem;
+  font-weight: 650;
+}
+.language-list dd {
+  margin: .2rem 0 0;
+  color: var(--muted);
+  font-size: .88rem;
+}
+.profile-scores {
+  margin-top: 1rem;
+}
+.profile-scores > h3 {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2rem;
+  font-size: 1.05rem;
+  font-weight: 620;
+}
+.profile-scores > h3 svg {
+  color: var(--blue);
+}
+.profile-scores dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.85rem, 3vw, 2.5rem);
+  margin: .35rem 0 0;
+}
+.profile-scores dl > div {
+  border-top: 1px solid var(--line);
+  padding-top: .7rem;
+}
+.profile-scores dt {
+  color: var(--muted);
+  font-size: .87rem;
+}
+.profile-scores dd {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .2rem .8rem;
+  margin: 0;
+}
+.profile-scores dd strong {
+  color: var(--text);
+  font-size: clamp(1.6rem, 4vw, 2.7rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+}
+.profile-scores dd span, .profile-scores dd.profile-score-detail {
+  color: var(--muted);
+  font-size: .83rem;
+}
+.profile-scores dd.profile-score-detail {
+  margin-top: .35rem;
+}
+.profile-recommendation {
+  position: relative;
+  align-self: center;
+  margin: 0;
+  padding: clamp(1.35rem, 3.1vw, 2.8rem);
+  border: 1px solid color-mix(in srgb, var(--blue) 28%, var(--line));
+  border-radius: 1.35rem;
+  background: radial-gradient(ellipse at 10% 0%, color-mix(in srgb, var(--blue) 12%, transparent), transparent 60%), var(--panel);
+}
+.profile-recommendation h2 {
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.profile-recommendation > svg {
+  margin-block: 1.05rem .7rem;
+  color: var(--blue);
+}
+.profile-recommendation blockquote {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(.98rem, 1.45vw, 1.17rem);
+  line-height: 1.68;
+}
+.profile-recommendation figcaption {
+  display: grid;
+  gap: .2rem;
+  margin-top: 1.45rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--line);
+}
+.profile-recommendation figcaption span {
+  color: var(--muted);
+  font-size: .83rem;
+}
+@media (max-width: 760px) {
+  .profile-details-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

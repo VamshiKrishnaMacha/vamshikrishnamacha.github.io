@@ -1,0 +1,347 @@
+:is(#experience, #skills, #education, #credentials, #impact, #research, #recognition, #contact) {
+  --chapter-line: color-mix(in srgb, var(--line) 82%, var(--text));
+  --chapter-warm: color-mix(in srgb, #d3a777 54%, var(--text));
+}
+
+:is(#experience, #education, #research) .section-intro h2 {
+  font-size: clamp(2.7rem, 6vw, 5.4rem);
+}
+
+#experience {
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr);
+  gap: clamp(1.6rem, 5vw, 5rem);
+  border-top: 1px solid var(--line);
+}
+
+#experience .timeline {
+  gap: 0;
+  border-left: 1px solid var(--chapter-line);
+}
+
+#experience .timeline article {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.4fr);
+  gap: .8rem clamp(.8rem, 2.4vw, 1.65rem);
+  border: 0;
+  padding: 1.4rem 0 1.4rem clamp(1.1rem, 3vw, 2rem);
+}
+
+#experience .timeline article + article {
+  border-top: 1px solid var(--line);
+}
+
+#experience .timeline article::before {
+  position: absolute;
+  top: 1.8rem;
+  left: -4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--chapter-warm);
+  content: "";
+}
+
+#experience .timeline h3 {
+  font-size: clamp(1.15rem, 2.3vw, 1.55rem);
+  line-height: 1.2;
+}
+
+#experience .role {
+  grid-column: 2;
+  margin: 0;
+}
+
+#experience .role .eyebrow {
+  color: var(--chapter-warm);
+  letter-spacing: .035em;
+}
+
+#experience .role h4 {
+  margin-block: .25rem;
+  font-size: 1.04rem;
+  line-height: 1.4;
+}
+
+:is(#skills, #credentials) .filter-bar {
+  margin-bottom: 1.25rem;
+}
+
+:is(#skills, #credentials) .filter-bar label {
+  min-width: min(100%, 13rem);
+  color: var(--muted);
+}
+
+:is(#skills, #credentials) .filter-bar :is(input, select) {
+  border: 0;
+  border-bottom: 1px solid var(--chapter-line);
+  border-radius: .25rem .25rem 0 0;
+  background: color-mix(in srgb, var(--bg) 65%, var(--panel));
+}
+
+#skills {
+  background:
+    radial-gradient(ellipse at 78% 0%, color-mix(in srgb, var(--blue) 8%, transparent), transparent 58%),
+    var(--panel);
+}
+
+#skills .item-grid {
+  gap: 0 clamp(1.4rem, 4vw, 3.2rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#skills .item-grid article {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--chapter-line);
+  border-radius: 0;
+  padding: 1.25rem 0 1.45rem;
+}
+
+#skills .item-grid h3 {
+  font-size: clamp(1.1rem, 1.85vw, 1.43rem);
+  line-height: 1.25;
+}
+
+#skills .item-grid p {
+  margin-top: .4rem;
+}
+
+#education {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.72fr);
+  gap: clamp(1.6rem, 5vw, 4.6rem);
+}
+
+#education .timeline {
+  gap: 0;
+}
+
+#education .timeline article {
+  border: 0;
+  border-top: 1px solid var(--chapter-line);
+  padding: clamp(.9rem, 2.4vw, 1.35rem) 0;
+}
+
+#education .timeline h3 {
+  margin-block: .35rem .25rem;
+  font-size: clamp(1.08rem, 2.3vw, 1.57rem);
+  line-height: 1.24;
+}
+
+#credentials .item-grid {
+  gap: 0 clamp(1.5rem, 5vw, 4.4rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+#credentials .item-grid details {
+  border: 0;
+  border-top: 1px solid var(--chapter-line);
+  border-radius: 0;
+  padding: .05rem 0 .65rem;
+  background: transparent;
+}
+
+#credentials summary {
+  position: relative;
+  display: block;
+  min-height: 44px;
+  padding: .8rem 1.75rem .3rem 0;
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+#credentials summary::-webkit-details-marker {
+  display: none;
+}
+
+#credentials summary::after {
+  content: "";
+  position: absolute;
+  top: 1.06rem;
+  right: .35rem;
+  width: .5rem;
+  height: .5rem;
+  border: solid var(--blue);
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+  transition: transform .2s ease;
+}
+
+#credentials details[open] summary::after {
+  transform: translateY(.2rem) rotate(225deg);
+}
+
+#credentials details p {
+  margin: .35rem 0 0;
+}
+
+#impact .item-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 1.5rem;
+  row-gap: .75rem;
+}
+
+#impact details {
+  padding: .8rem .15rem 1.05rem;
+  border: 0;
+  border-top: 1px solid var(--chapter-line);
+  border-radius: 0;
+  background: transparent;
+}
+
+#impact summary {
+  margin-top: .35rem;
+  color: var(--text);
+}
+
+#research .editorial {
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.6fr);
+  gap: clamp(1.6rem, 5vw, 4.6rem);
+}
+
+#research .stack {
+  gap: 0;
+}
+
+#research .research-card {
+  border: 0;
+  border-top: 1px solid var(--chapter-line);
+  border-radius: 0;
+  padding: clamp(1.15rem, 3.5vw, 2.3rem) 0;
+  background: transparent;
+}
+
+#research .research-card h3 {
+  max-width: 31ch;
+  margin-block: .65rem;
+  font-size: clamp(1.28rem, 2.9vw, 2.14rem);
+  line-height: 1.16;
+  letter-spacing: -.033em;
+}
+
+#recognition .recognition-row {
+  grid-template-columns: 1.26fr 1fr .9fr;
+  gap: 0 clamp(1.2rem, 4vw, 3.4rem);
+  margin-bottom: 0;
+}
+
+#recognition .recognition-row article {
+  position: relative;
+  padding: 1.28rem 0;
+  border: 0;
+  border-top: 1px solid var(--chapter-warm);
+  border-radius: 0;
+  background: transparent;
+}
+
+#recognition .recognition-row h3 {
+  max-width: 22ch;
+  font-size: clamp(1.15rem, 2.35vw, 1.85rem);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+
+#contact {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, .85fr);
+  align-items: end;
+  gap: .6rem clamp(1.2rem, 4vw, 3.4rem);
+  border-top: 1px solid var(--chapter-line);
+  text-align: left;
+}
+
+#contact::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 90% 55%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 57%);
+  content: "";
+}
+
+#contact > .eyebrow,
+#contact h2 {
+  grid-column: 1;
+}
+
+#contact > .eyebrow {
+  color: var(--chapter-warm);
+}
+
+#contact h2 {
+  margin: .3rem 0 0;
+  font-size: clamp(2.8rem, 6.55vw, 6.3rem);
+}
+
+#contact .hero-actions {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  justify-content: start;
+  margin: 0;
+}
+
+@media (min-width: 901px) {
+  #experience > .section-intro {
+    position: sticky;
+    top: 6.75rem;
+    align-self: start;
+  }
+
+  #skills > .shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 2rem;
+    align-items: end;
+  }
+
+  #skills > .shell > :not(.section-intro, .filter-bar) {
+    grid-column: 1 / -1;
+  }
+
+  #skills .filter-bar {
+    margin-bottom: clamp(1.6rem, 4vw, 3.5rem);
+  }
+}
+
+@media (max-width: 900px) {
+  #skills .item-grid,
+  #impact .item-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 740px) {
+  #experience,
+  #education,
+  #research .editorial,
+  #recognition .recognition-row,
+  #contact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(#experience, #education, #research) .section-intro {
+    margin-bottom: 0;
+  }
+
+  #contact .hero-actions {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 520px) {
+  #experience .timeline article,
+  #skills .item-grid,
+  #credentials .item-grid,
+  #impact .item-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #experience .role {
+    grid-column: 1;
+  }
+}
