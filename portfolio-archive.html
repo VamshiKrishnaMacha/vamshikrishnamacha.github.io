@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Vamshi Krishna Macha - AI Benchmark Engineer, Agentic AI Systems, MLOps and LLMOps, Software Engineer."/>
+<title>Vamshi Krishna Macha - AI Benchmark Engineer</title>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{--white:#ffffff;--gray-bg:#f5f5f7;--ink:#1d1d1f;--soft:#86868b;--blue:#0071e3;--blue-h:#0077ed;--divider:#d2d2d7;--font:-apple-system,"SF Pro Display","Helvetica Neue",Arial,sans-serif;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .72s cubic-bezier(.25,.46,.45,.94),transform .72s cubic-bezier(.25,.46,.45,.94);}
+.reveal.visible{opacity:1;transform:translateY(0);}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08);}
+.nav-logo{font-size:17px;font-weight:600;letter-spacing:-0.02em;}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none;}
+.nav-links li a{font-size:13px;color:var(--ink);opacity:.85;transition:opacity .2s;}
+.nav-links li a:hover{opacity:1;}
+.nav-hire{font-size:13px;font-weight:500;color:#fff!important;background:var(--blue);padding:7px 18px;border-radius:980px;opacity:1!important;transition:background .2s;}
+.nav-hire:hover{background:var(--blue-h);}
+@media(max-width:720px){.nav-links{display:none;}}
+#hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;}
+.hero-eyebrow{font-size:14px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:16px;}
+.hero-name{font-size:clamp(48px,8vw,90px);font-weight:700;letter-spacing:-0.04em;line-height:1.03;margin-bottom:18px;}
+.hero-title{font-size:clamp(17px,2.4vw,22px);color:var(--soft);max-width:640px;margin:0 auto 36px;line-height:1.5;}
+.hero-title strong{color:var(--ink);font-weight:500;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;}
+.btn-primary{font-size:15px;font-weight:500;color:#fff;background:var(--blue);padding:14px 30px;border-radius:980px;display:inline-flex;align-items:center;gap:8px;transition:background .2s,box-shadow .2s,transform .15s;}
+.btn-primary:hover{background:var(--blue-h);box-shadow:0 6px 20px rgba(0,113,227,.35);transform:translateY(-1px);}
+.btn-secondary{font-size:15px;font-weight:500;color:var(--blue);padding:13px 30px;border-radius:980px;border:1.5px solid var(--blue);display:inline-block;transition:background .2s,color .2s,transform .15s;}
+.btn-secondary:hover{background:var(--blue);color:#fff;transform:translateY(-1px);}
+.hero-stats{display:flex;gap:40px;margin-top:64px;flex-wrap:wrap;justify-content:center;}
+.hero-stat{text-align:center;}
+.hero-stat-num{font-size:36px;font-weight:700;letter-spacing:-0.03em;}
+.hero-stat-label{font-size:13px;color:var(--soft);margin-top:4px;}
+section{padding:100px 24px;}
+.section-inner{max-width:980px;margin:0 auto;}
+.section-eyebrow{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:12px;text-align:center;}
+.section-headline{font-size:clamp(36px,5vw,56px);font-weight:700;letter-spacing:-0.03em;line-height:1.06;text-align:center;margin-bottom:16px;}
+.section-sub{font-size:17px;color:var(--soft);text-align:center;max-width:560px;margin:0 auto 64px;line-height:1.55;}
+#about{background:var(--gray-bg);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+@media(max-width:720px){.about-grid{grid-template-columns:1fr;}}
+.about-headline{font-size:clamp(28px,4vw,44px);font-weight:700;letter-spacing:-0.03em;line-height:1.1;margin-bottom:24px;}
+.about-body{font-size:17px;color:#3a3a3c;line-height:1.65;}
+.about-body p+p{margin-top:16px;}
+.kpi-row{display:flex;align-items:center;gap:20px;padding:22px 0;}
+.kpi-row+.kpi-row{border-top:1px solid var(--divider);}
+.kpi-num{font-size:40px;font-weight:700;letter-spacing:-0.04em;color:var(--blue);min-width:110px;}
+.kpi-desc{font-size:15px;color:var(--soft);line-height:1.5;}
+.kpi-desc strong{color:var(--ink);display:block;font-size:16px;margin-bottom:2px;}
+#experience{background:var(--white);}
+.exp-item{padding:36px 0;display:grid;grid-template-columns:220px 1fr;gap:32px;border-top:1px solid var(--divider);}
+.exp-item:last-child{border-bottom:1px solid var(--divider);}
+@media(max-width:720px){.exp-item{grid-template-columns:1fr;gap:8px;}}
+.exp-period{font-size:13px;color:var(--soft);margin-bottom:4px;}
+.exp-company{font-size:15px;font-weight:600;}
+.exp-location{font-size:13px;color:var(--soft);margin-top:2px;}
+.exp-role{font-size:20px;font-weight:700;letter-spacing:-0.02em;margin-bottom:14px;}
+.exp-bullets{list-style:none;}
+.exp-bullets li{font-size:15px;color:#3a3a3c;line-height:1.55;padding:10px 0 10px 20px;border-top:1px solid var(--divider);position:relative;}
+.exp-bullets li:first-child{border-top:none;padding-top:0;}
+.exp-bullets li::before{content:'';position:absolute;left:0;top:50%;width:5px;height:5px;border-radius:50%;background:var(--blue);transform:translateY(-50%);}
+.exp-bullets li:first-child::before{top:10px;transform:none;}
+.metric-tag{display:inline-block;background:rgba(0,113,227,.08);color:var(--blue);font-size:12px;font-weight:600;padding:2px 10px;border-radius:980px;margin-left:6px;vertical-align:middle;}
+#flagship{background:#000;padding:120px 24px;color:#fff;}
+.flagship-inner{max-width:980px;margin:0 auto;}
+.flagship-eyebrow{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6e6e73;margin-bottom:12px;}
+.flagship-headline{font-size:clamp(40px,7vw,80px);font-weight:700;letter-spacing:-0.04em;line-height:1.02;margin-bottom:20px;}
+.flagship-headline span{color:#0a84ff;}
+.flagship-sub{font-size:19px;color:#86868b;max-width:560px;line-height:1.55;margin-bottom:56px;}
+.flagship-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#2c2c2e;border-radius:18px;overflow:hidden;margin-bottom:56px;}
+@media(max-width:640px){.flagship-stats{grid-template-columns:1fr;}}
+.flagship-stat{background:#1c1c1e;padding:36px 28px;text-align:center;}
+.flagship-stat-num{font-size:48px;font-weight:700;letter-spacing:-0.04em;color:#0a84ff;margin-bottom:8px;}
+.flagship-stat-label{font-size:14px;color:#86868b;line-height:1.4;}
+.flagship-tags{display:flex;flex-wrap:wrap;gap:10px;}
+.flagship-tag{font-size:13px;font-weight:500;color:#ebebf5;background:#2c2c2e;padding:8px 18px;border-radius:980px;border:1px solid #3a3a3c;}
+#projects{background:var(--gray-bg);}
+.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+@media(max-width:720px){.projects-grid{grid-template-columns:1fr;}}
+.project-card{background:var(--white);border-radius:18px;padding:36px 32px;transition:transform .25s,box-shadow .25s;}
+.project-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.08);}
+.project-icon{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#0071e3,#00a6fb);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:20px;}
+.project-name{font-size:20px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px;}
+.project-desc{font-size:14px;color:var(--soft);line-height:1.6;margin-bottom:22px;}
+.pm-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--divider);font-size:13px;}
+.pm-row:first-child{border-top:none;padding-top:0;}
+.pm-key{color:var(--soft);}
+.pm-val{font-weight:600;}
+.project-stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px;}
+.stack-tag{font-size:11px;font-weight:500;background:var(--gray-bg);color:var(--soft);padding:4px 12px;border-radius:980px;}
+#skills{background:var(--white);}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+@media(max-width:900px){.skills-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:500px){.skills-grid{grid-template-columns:1fr;}}
+.skill-card{background:var(--gray-bg);border-radius:16px;padding:28px 24px;}
+.skill-icon{font-size:28px;margin-bottom:14px;}
+.skill-category{font-size:15px;font-weight:700;margin-bottom:12px;}
+.skill-item{font-size:13px;color:var(--soft);padding:5px 0;border-top:1px solid var(--divider);}
+.skill-item:first-child{border-top:none;padding-top:0;}
+#research{background:var(--gray-bg);}
+.research-item{padding:28px 0;border-top:1px solid var(--divider);display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;}
+.research-item:last-child{border-bottom:1px solid var(--divider);}
+.research-badge{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--blue);background:rgba(0,113,227,.08);padding:5px 12px;border-radius:980px;white-space:nowrap;margin-top:2px;}
+.research-title{font-size:17px;font-weight:600;margin-bottom:6px;line-height:1.4;}
+.research-venue{font-size:14px;color:var(--soft);}
+#hire-banner{background:linear-gradient(135deg,#0071e3,#0055b3);padding:80px 24px;text-align:center;}
+.banner-headline{font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-0.03em;color:#fff;margin-bottom:14px;}
+.banner-sub{font-size:17px;color:rgba(255,255,255,.75);margin-bottom:36px;max-width:480px;margin-left:auto;margin-right:auto;}
+.btn-white{font-size:15px;font-weight:600;color:var(--blue);background:#fff;padding:14px 36px;border-radius:980px;display:inline-block;transition:box-shadow .2s,transform .15s;}
+.btn-white:hover{box-shadow:0 8px 30px rgba(0,0,0,.2);transform:translateY(-2px);}
+#education{background:var(--white);}
+.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+@media(max-width:640px){.edu-grid{grid-template-columns:1fr;}}
+.edu-card{background:var(--gray-bg);border-radius:16px;padding:28px 24px;}
+.edu-degree{font-size:17px;font-weight:700;margin-bottom:6px;}
+.edu-school{font-size:15px;font-weight:500;color:var(--blue);margin-bottom:4px;}
+.edu-period{font-size:13px;color:var(--soft);}
+#certifications{background:var(--gray-bg);}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px;}
+.cert-item{padding:18px 0;border-top:1px solid var(--divider);}
+.cert-item:nth-child(-n+3){border-top:none;}
+.cert-name{font-size:14px;font-weight:600;margin-bottom:4px;}
+.cert-issuer{font-size:12px;color:var(--soft);}
+@media(max-width:720px){.cert-grid{grid-template-columns:repeat(2,1fr);}.cert-item:nth-child(-n+3){border-top:1px solid var(--divider);}.cert-item:nth-child(-n+2){border-top:none;}}
+#awards{background:var(--white);}
+.award-item{display:flex;align-items:center;gap:20px;padding:22px 0;border-top:1px solid var(--divider);}
+.award-item:first-child{border-top:none;}
+.award-trophy{font-size:28px;width:44px;text-align:center;flex-shrink:0;}
+.award-title{font-size:16px;font-weight:600;margin-bottom:3px;}
+.award-detail{font-size:14px;color:var(--soft);}
+#contact{background:var(--gray-bg);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+@media(max-width:720px){.contact-grid{grid-template-columns:1fr;gap:36px;}}
+.contact-headline{font-size:clamp(32px,5vw,52px);font-weight:700;letter-spacing:-0.03em;line-height:1.08;margin-bottom:20px;}
+.contact-sub{font-size:17px;color:var(--soft);line-height:1.6;margin-bottom:36px;}
+.contact-cta{display:flex;flex-direction:column;gap:14px;padding-top:8px;}
+.contact-link-row{display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid var(--divider);transition:gap .2s;}
+.contact-link-row:first-child{border-top:none;padding-top:0;}
+.contact-link-row:hover{gap:20px;}
+.contact-link-icon{font-size:20px;width:32px;text-align:center;flex-shrink:0;}
+.contact-link-label{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin-bottom:1px;}
+.contact-link-value{font-size:15px;font-weight:500;color:var(--blue);}
+footer{background:var(--white);padding:40px 24px;border-top:1px solid var(--divider);}
+.footer-inner{max-width:980px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-copy{font-size:13px;color:var(--soft);}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{font-size:13px;color:var(--soft);transition:color .2s;}
+.footer-links a:hover{color:var(--blue);}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">Vamshi Krishna Macha</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#flagship">Wagon</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a class="nav-hire" href="mailto:vamshikrishnamacha1358@gmail.com?subject=Job%20Opportunity%20for%20Vamshi%20Krishna%20Macha">Hire Me</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-eyebrow">Open to Opportunities Worldwide</div>
+  <h1 class="hero-name">Vamshi Krishna<br>Macha</h1>
+  <p class="hero-title"><strong>AI Benchmark Engineer</strong> &middot; Agentic AI Systems &middot; MLOps &amp; LLMOps &middot; Software Engineer</p>
+  <div class="hero-actions">
+    <a class="btn-primary" href="mailto:vamshikrishnamacha1358@gmail.com?subject=Job%20Opportunity%20for%20Vamshi%20Krishna%20Macha">&#9993; Hire Me</a>
+    <a class="btn-secondary" href="#projects">View Work</a>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-num">5+</div><div class="hero-stat-label">Years Experience</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">50+</div><div class="hero-stat-label">Benchmark Tasks Shipped</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Regression Detection Rate</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">0.98</div><div class="hero-stat-label">mAP@50 Computer Vision</div></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">About</div>
+    <div class="about-grid">
+      <div>
+        <h2 class="about-headline">Building the evaluation infrastructure for autonomous AI.</h2>
+        <div class="about-body">
+          <p>Software Engineer with <strong>5 years</strong> of progressive experience architecting agentic AI evaluation systems, multi-agent benchmark frameworks, and production MLOps/LLMOps pipelines.</p>
+          <p>Deep expertise in Python, Docker, automated verification logic, and LLM-based reasoning evaluation. Built Harbor-format multi-agent task packages with reward-hacking-resistant verifiers.</p>
+          <p>Practitioner of AI coding agents (Claude Code, GitHub Copilot, Cursor) &mdash; delivering measurable outcomes at every engagement.</p>
+        </div>
+      </div>
+      <div>
+        <div class="kpi-row"><div class="kpi-num">100%</div><div class="kpi-desc"><strong>Regression Detection Rate</strong>Improved from 61.1% baseline via agentic testing</div></div>
+        <div class="kpi-row"><div class="kpi-num">0.98</div><div class="kpi-desc"><strong>mAP@50 Computer Vision</strong>Road monitoring across 6 international datasets</div></div>
+        <div class="kpi-row"><div class="kpi-num">30%+</div><div class="kpi-desc"><strong>QA Overhead Reduced</strong>Through automated verifier pipelines</div></div>
+        <div class="kpi-row"><div class="kpi-num">40%</div><div class="kpi-desc"><strong>Manual Review Reduced</strong>Wagon CV system on Indian Railways NWR</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="experience">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Experience</div>
+    <h2 class="section-headline">Where I've built.</h2>
+    <p class="section-sub">Five years of progressive engineering across AI evaluation, computer vision, data engineering, and applied ML.</p>
+    <div>
+      <div class="exp-item">
+        <div><div class="exp-period">Jul 2026 &ndash; Present</div><div class="exp-company">Handshake (Turing AI Platform)</div><div class="exp-location">Remote &middot; Contractor</div></div>
+        <div>
+          <div class="exp-role">AI Benchmark Engineer &amp; Evaluation Specialist</div>
+          <ul class="exp-bullets">
+            <li>Designed and shipped <strong>50+ agentic AI benchmark tasks</strong> in Harbor format &mdash; multi-agent hierarchical decompositions, single-agent baselines, adversarial verifier labs, and long-horizon code synthesis challenges.</li>
+            <li>Authored verify.py scripts with <strong>1:2:3 reward blend</strong> (static / reward-hacking / partial-oracle), live API round-trip spot-checks, and LLM judge integration. <span class="metric-tag">-30% false positives</span></li>
+            <li>Architected multi-agent DAG decomposition (dag_depth=3, dag_width=25-30) demonstrating reward <strong>0.77-0.78 multi-agent vs 0.0 single-agent</strong> on complex knowledge tasks.</li>
+            <li>Built Pass@K evaluation frameworks achieving <strong>~1e-12 NRMSE</strong> on reference validation. <span class="metric-tag">~30% QA time saved</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div><div class="exp-period">Apr 2026 &ndash; Present</div><div class="exp-company">AiSPRY</div><div class="exp-location">Hyderabad, India &middot; Full-time</div></div>
+        <div>
+          <div class="exp-role">AI Research &amp; Engineering Intern</div>
+          <ul class="exp-bullets">
+            <li>Architected <strong>Wagon</strong> &mdash; a CV platform for real-time wagon inspection for Indian Railways NWR zone &mdash; using YOLOv8/YOLOv11, React, and Flask. <span class="metric-tag">&lt;200ms latency</span> <span class="metric-tag">-40% workload</span></li>
+            <li>Engineered defect-detection pipelines over <strong>10,000+ inspection images</strong>, reducing manual review by ~40%.</li>
+            <li>Built and productionized RAG pipelines (LangChain, LlamaIndex, ChromaDB, LangSmith, Groq LLMs).</li>
+            <li>Operationalized MLOps/LLMOps via FastAPI, Docker, Kubernetes, and MLflow for production deployment.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div><div class="exp-period">Jun 2023 &ndash; Mar 2026</div><div class="exp-company">Self-Employed</div><div class="exp-location">Remote, India &middot; Consulting</div></div>
+        <div>
+          <div class="exp-role">Data &amp; AI Engineer (Independent Consulting)</div>
+          <ul class="exp-bullets">
+            <li>Delivered ETL/ELT pipelines on Azure Data Factory, Databricks, and Apache Spark into Delta Lake warehouses with automated data-quality checks.</li>
+            <li>Built Python FastAPI microservices with MongoDB and Redis on Azure Kubernetes Service (AKS).</li>
+            <li>Implemented 10+ Power BI and Tableau dashboards. <span class="metric-tag">-35% ad-hoc requests</span></li>
+            <li>Integrated AI coding agents (GitHub Copilot, Claude Code, Cursor). <span class="metric-tag">~25% faster delivery</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div><div class="exp-period">Jan 2022 &ndash; May 2023</div><div class="exp-company">Freelance / Academic</div><div class="exp-location">India</div></div>
+        <div>
+          <div class="exp-role">Junior Python &amp; ML Engineer</div>
+          <ul class="exp-bullets">
+            <li>Developed CNN-based image classification models (TensorFlow, Keras) achieving <strong>&gt;92% accuracy</strong>; published as research preprint.</li>
+            <li>Python/Pandas/NumPy EDA and feature engineering across structured and image datasets.</li>
+            <li>SQL reporting pipelines (CTEs, window functions) for business analytics use cases.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flagship">
+  <div class="flagship-inner reveal">
+    <div class="flagship-eyebrow">Flagship Project</div>
+    <h2 class="flagship-headline">Wagon.<br><span>Railways, reimagined.</span></h2>
+    <p class="flagship-sub">Real-time computer vision inspection system for Indian Railways NWR zone &mdash; deployed at production scale with sub-200ms per-frame latency.</p>
+    <div class="flagship-stats">
+      <div class="flagship-stat"><div class="flagship-stat-num">&lt;200ms</div><div class="flagship-stat-label">Per-Frame Inference Latency</div></div>
+      <div class="flagship-stat"><div class="flagship-stat-num">40%</div><div class="flagship-stat-label">Reduction in Manual Review</div></div>
+      <div class="flagship-stat"><div class="flagship-stat-num">10K+</div><div class="flagship-stat-label">Image Validation Set</div></div>
+    </div>
+    <div class="flagship-tags">
+      <span class="flagship-tag">YOLOv8 / YOLOv11</span><span class="flagship-tag">React</span><span class="flagship-tag">Flask</span><span class="flagship-tag">Docker</span><span class="flagship-tag">Kubernetes</span><span class="flagship-tag">MLflow</span><span class="flagship-tag">Edge Inference</span><span class="flagship-tag">Indian Railways NWR</span>
+    </div>
+  </div>
+</section>
+<section id="projects">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Projects</div>
+    <h2 class="section-headline">Built to measure.</h2>
+    <p class="section-sub">Every project ships with real metrics &mdash; not vanity numbers.</p>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-icon">&#9881;</div>
+        <div class="project-name">SwarmBench Task Package Suite</div>
+        <div class="project-desc">10+ complete Harbor-format multi-agent benchmark task packages with hierarchical DAG decompositions, reward-hacking-resistant verifiers, and rubric_manifest.json scoring.</div>
+        <div><div class="pm-row"><span class="pm-key">Multi-agent reward</span><span class="pm-val">0.78 vs 0.0 single-agent</span></div><div class="pm-row"><span class="pm-key">DAG depth / width</span><span class="pm-val">3 / 25-30</span></div><div class="pm-row"><span class="pm-key">Task packages</span><span class="pm-val">10+ complete</span></div></div>
+        <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">Docker</span><span class="stack-tag">YAML</span><span class="stack-tag">Harbor</span><span class="stack-tag">LLM APIs</span></div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon">&#128202;</div>
+        <div class="project-name">RegressionNet</div>
+        <div class="project-desc">End-to-end agentic regression-testing system with AI-generated tests, sandboxed execution and repair, mutation testing, skeptic analysis, and iterative orchestration. micro1 Frontier Engineering Challenge 2026.</div>
+        <div><div class="pm-row"><span class="pm-key">Regression Detection Rate</span><span class="pm-val">61.1% to 100%</span></div><div class="pm-row"><span class="pm-key">Tests passing</span><span class="pm-val">248</span></div><div class="pm-row"><span class="pm-key">Regressions detected</span><span class="pm-val">36 / 36</span></div></div>
+        <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">pytest</span><span class="stack-tag">Docker</span><span class="stack-tag">Mutation Testing</span></div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon">&#128161;</div>
+        <div class="project-name">RAG Enterprise Knowledge Assistant</div>
+        <div class="project-desc">Production RAG system over enterprise corpora with full LLMOps governance &mdash; prompt versioning, automated LLM evaluation, and continuous pipeline monitoring via LangSmith.</div>
+        <div><div class="pm-row"><span class="pm-key">Observability</span><span class="pm-val">LangSmith end-to-end</span></div><div class="pm-row"><span class="pm-key">LLM provider</span><span class="pm-val">Groq (ultra-low latency)</span></div><div class="pm-row"><span class="pm-key">Vector store</span><span class="pm-val">ChromaDB</span></div></div>
+        <div class="project-stack"><span class="stack-tag">LangChain</span><span class="stack-tag">ChromaDB</span><span class="stack-tag">Groq</span><span class="stack-tag">LangSmith</span><span class="stack-tag">FastAPI</span></div>
+      </div>
+      <div class="project-card">
+        <div class="project-icon">&#128247;</div>
+        <div class="project-name">Road Infrastructure Monitoring System</div>
+        <div class="project-desc">Autonomous lane-marking and road-damage detection trained across 6 international datasets (USA, Canada, UK, UAE, Japan, China). Resulted in a research preprint publication.</div>
+        <div><div class="pm-row"><span class="pm-key">mAP@50</span><span class="pm-val">0.98 (YOLOv11)</span></div><div class="pm-row"><span class="pm-key">International datasets</span><span class="pm-val">6 countries</span></div><div class="pm-row"><span class="pm-key">Output</span><span class="pm-val">Research preprint</span></div></div>
+        <div class="project-stack"><span class="stack-tag">YOLOv8</span><span class="stack-tag">YOLOv11</span><span class="stack-tag">Python</span><span class="stack-tag">MLOps</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Skills</div>
+    <h2 class="section-headline">Full-stack AI engineering.</h2>
+    <p class="section-sub">From benchmark design to production deployment &mdash; the complete toolchain.</p>
+    <div class="skills-grid">
+      <div class="skill-card"><div class="skill-icon">&#127919;</div><div class="skill-category">AI Benchmark &amp; Eval</div><div><div class="skill-item">Harbor task format</div><div class="skill-item">verify.py design</div><div class="skill-item">rubric_manifest.json</div><div class="skill-item">Reward-hacking detection</div><div class="skill-item">Pass@K evaluation</div><div class="skill-item">Multi-agent DAG design</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#129302;</div><div class="skill-category">Agentic AI &amp; LLMs</div><div><div class="skill-item">Claude Code &middot; Copilot &middot; Cursor</div><div class="skill-item">LangChain &middot; LlamaIndex</div><div class="skill-item">LangSmith &middot; Groq</div><div class="skill-item">RAG pipelines</div><div class="skill-item">Prompt engineering</div><div class="skill-item">LLMOps governance</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#128300;</div><div class="skill-category">Testing &amp; QA</div><div><div class="skill-item">pytest &middot; TDD</div><div class="skill-item">Mutation testing</div><div class="skill-item">CI/CD (GitHub Actions)</div><div class="skill-item">Sandboxed execution</div><div class="skill-item">Regression detection</div><div class="skill-item">Automated verifiers</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#128051;</div><div class="skill-category">Docker &amp; Containers</div><div><div class="skill-item">Dockerfile authoring</div><div class="skill-item">Multi-stage builds</div><div class="skill-item">Docker Compose</div><div class="skill-item">Kubernetes / AKS</div><div class="skill-item">Container debugging</div><div class="skill-item">Reproducible envs</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#128190;</div><div class="skill-category">Data Engineering</div><div><div class="skill-item">Databricks &middot; Spark</div><div class="skill-item">Azure Data Factory</div><div class="skill-item">Apache Airflow</div><div class="skill-item">Delta Lake &middot; Snowflake</div><div class="skill-item">ETL / ELT pipelines</div><div class="skill-item">Data warehousing</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#128065;</div><div class="skill-category">MLOps &amp; CV</div><div><div class="skill-item">MLflow &middot; experiment tracking</div><div class="skill-item">YOLOv8 / YOLOv11</div><div class="skill-item">FastAPI microservices</div><div class="skill-item">ChromaDB &middot; Redis</div><div class="skill-item">Model versioning</div><div class="skill-item">Drift monitoring</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#9729;</div><div class="skill-category">Cloud</div><div><div class="skill-item">Azure (ADF, AKS, AI Foundry)</div><div class="skill-item">AWS</div><div class="skill-item">Oracle Cloud (OCI)</div><div class="skill-item">Git / GitHub</div><div class="skill-item">Power BI &middot; Tableau</div></div></div>
+      <div class="skill-card"><div class="skill-icon">&#128187;</div><div class="skill-category">Languages</div><div><div class="skill-item">Python (advanced)</div><div class="skill-item">SQL</div><div class="skill-item">YAML &middot; JSON &middot; TOML</div><div class="skill-item">Bash / Shell</div></div></div>
+    </div>
+  </div>
+</section>
+<section id="research">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Research</div>
+    <h2 class="section-headline">Published work.</h2>
+    <p class="section-sub">Contributions to the research community alongside engineering practice.</p>
+    <div>
+      <div class="research-item">
+        <span class="research-badge">Preprint &middot; 2026</span>
+        <div>
+          <div class="research-title">Architecting a Paradigm of Computational Intelligence for Autonomous Transportation Infrastructure Assessment</div>
+          <div class="research-venue">Comparative evaluation of YOLOv8 and YOLOv11 for intelligent road infrastructure monitoring across 6 international datasets &middot; mAP@50 of 0.98</div>
+        </div>
+      </div>
+      <div class="research-item">
+        <span class="research-badge">Published &middot; 2024</span>
+        <div>
+          <div class="research-title">Deciphering the Interplay Between Social Media Engagement, Consumer Psychology, and Purchasing Decisions</div>
+          <div class="research-venue">International Research Journal of Modernization in Engineering, Technology &amp; Sciences (IRJMETS)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hire-banner">
+  <div class="reveal">
+    <h2 class="banner-headline">Let's build something<br>extraordinary together.</h2>
+    <p class="banner-sub">Open to Senior AI/ML Engineer, AI Evaluation, Agentic Systems, and MLOps roles globally.</p>
+    <a class="btn-white" href="mailto:vamshikrishnamacha1358@gmail.com?subject=Job%20Opportunity%20for%20Vamshi%20Krishna%20Macha">&#9993;&nbsp;&nbsp;Hire Me</a>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Education</div>
+    <h2 class="section-headline">Academic foundation.</h2>
+    <p class="section-sub">Multidisciplinary background spanning AI, data science, financial engineering, and business.</p>
+    <div class="edu-grid">
+      <div class="edu-card"><div class="edu-degree">Diploma in Data Science &amp; Artificial Intelligence</div><div class="edu-school">State University of New York (SUNY), Potsdam</div><div class="edu-period">Apr 2026 &ndash; Oct 2026</div></div>
+      <div class="edu-card"><div class="edu-degree">MS Fellowship &mdash; Financial Engineering</div><div class="edu-school">WorldQuant University</div><div class="edu-period">Oct 2025 &ndash; Nov 2027</div></div>
+      <div class="edu-card"><div class="edu-degree">MBA &mdash; Big Data &amp; Business Analytics</div><div class="edu-school">Parul University</div><div class="edu-period">Jul 2022 &ndash; May 2024</div></div>
+      <div class="edu-card"><div class="edu-degree">BBA &mdash; Business Administration &amp; Management</div><div class="edu-school">Parul University</div><div class="edu-period">Jul 2019 &ndash; Apr 2022</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Certifications</div>
+    <h2 class="section-headline">Credentials.</h2>
+    <p class="section-sub">Verified expertise across cloud, AI, and security domains.</p>
+    <div class="cert-grid">
+      <div class="cert-item"><div class="cert-name">Oracle Cloud Infrastructure Architect Associate</div><div class="cert-issuer">Oracle &middot; 1Z0-1072-26</div></div>
+      <div class="cert-item"><div class="cert-name">Oracle Data Science Professional</div><div class="cert-issuer">Oracle University</div></div>
+      <div class="cert-item"><div class="cert-name">Oracle Generative AI Professional</div><div class="cert-issuer">Oracle University</div></div>
+      <div class="cert-item"><div class="cert-name">Oracle AI Vector Search Professional</div><div class="cert-issuer">Oracle University</div></div>
+      <div class="cert-item"><div class="cert-name">ISC2 CISSP</div><div class="cert-issuer">ISC2 &middot; Aug 2026</div></div>
+      <div class="cert-item"><div class="cert-name">Claude Academy: AI Capabilities &amp; Limitations</div><div class="cert-issuer">Anthropic &middot; Aug 2026</div></div>
+      <div class="cert-item"><div class="cert-name">Claude Academy: AI Fluency &mdash; Framework &amp; Foundations</div><div class="cert-issuer">Anthropic &middot; Aug 2026</div></div>
+      <div class="cert-item"><div class="cert-name">Claude Academy: MCP &mdash; Advanced Topics</div><div class="cert-issuer">Anthropic &middot; Aug 2026</div></div>
+      <div class="cert-item"><div class="cert-name">AI Agents Fundamentals</div><div class="cert-issuer">Hugging Face</div></div>
+      <div class="cert-item"><div class="cert-name">Convolutional Neural Networks</div><div class="cert-issuer">DeepLearning.AI</div></div>
+      <div class="cert-item"><div class="cert-name">Gemini Certified University Student</div><div class="cert-issuer">Google &middot; Oct 2025 &ndash; Oct 2028</div></div>
+      <div class="cert-item"><div class="cert-name">SwarmBench Trainer Certification</div><div class="cert-issuer">Turing / micro1 &middot; 2026</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="section-inner reveal">
+    <div class="section-eyebrow">Honors</div>
+    <h2 class="section-headline">Recognition.</h2>
+    <div>
+      <div class="award-item"><div class="award-trophy">&#127942;</div><div><div class="award-title">i-Hub Innovation Challenge Grant Awardee</div><div class="award-detail">&#8377;2,56,000 government innovation grant &middot; Competitive national selection &middot; 2021</div></div></div>
+      <div class="award-item"><div class="award-trophy">&#127758;</div><div><div class="award-title">Global Finance Trainee Honoree</div><div class="award-detail">Ureka Education Group, France &middot; 2020</div></div></div>
+      <div class="award-item"><div class="award-trophy">&#129351;</div><div><div class="award-title">Gold Medal &mdash; National Science Olympiad</div><div class="award-detail">Science Olympiad Foundation &middot; 2012</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-inner reveal">
+    <div class="contact-grid">
+      <div>
+        <div class="section-eyebrow" style="text-align:left;">Contact</div>
+        <h2 class="contact-headline">Ready to<br>work together.</h2>
+        <p class="contact-sub">Actively seeking opportunities in AI/ML Engineering, Agentic Systems, LLMOps, and Benchmark Engineering &mdash; remote or hybrid, globally.</p>
+        <div class="contact-cta">
+          <a class="btn-primary" style="width:fit-content;" href="mailto:vamshikrishnamacha1358@gmail.com?subject=Job%20Opportunity%20for%20Vamshi%20Krishna%20Macha">&#9993;&nbsp;&nbsp;Hire Me</a>
+          <a class="btn-secondary" style="width:fit-content;" href="https://linkedin.com/in/vamshi-krishna-macha" target="_blank" rel="noopener">View LinkedIn</a>
+        </div>
+      </div>
+      <div>
+        <div class="contact-link-row"><div class="contact-link-icon">&#9993;</div><div><div class="contact-link-label">Primary Email</div><a class="contact-link-value" href="mailto:vamshikrishnamacha1358@gmail.com">vamshikrishnamacha1358@gmail.com</a></div></div>
+        <div class="contact-link-row"><div class="contact-link-icon">&#128231;</div><div><div class="contact-link-label">Alternate Email</div><a class="contact-link-value" href="mailto:vamshikrishna.42025@gmail.com">vamshikrishna.42025@gmail.com</a></div></div>
+        <div class="contact-link-row"><div class="contact-link-icon">&#128222;</div><div><div class="contact-link-label">Phone</div><a class="contact-link-value" href="tel:+917993610145">+91 79936 10145</a></div></div>
+        <div class="contact-link-row"><div class="contact-link-icon">&#128188;</div><div><div class="contact-link-label">LinkedIn</div><a class="contact-link-value" href="https://linkedin.com/in/vamshi-krishna-macha" target="_blank" rel="noopener">linkedin.com/in/vamshi-krishna-macha</a></div></div>
+        <div class="contact-link-row"><div class="contact-link-icon">&#128025;</div><div><div class="contact-link-label">GitHub</div><a class="contact-link-value" href="https://github.com/VamshiKrishnaMacha" target="_blank" rel="noopener">github.com/VamshiKrishnaMacha</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-copy">&copy; 2026 Vamshi Krishna Macha. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="https://github.com/VamshiKrishnaMacha" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/vamshi-krishna-macha" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:vamshikrishnamacha1358@gmail.com?subject=Job%20Opportunity%20for%20Vamshi%20Krishna%20Macha">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ob=new IntersectionObserver(function(e){e.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target);}});},{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(function(el){ob.observe(el);});
+  var h=document.querySelectorAll('#hero .hero-eyebrow,#hero .hero-name,#hero .hero-title,#hero .hero-actions,#hero .hero-stats');
+  h.forEach(function(el,i){el.style.opacity='0';el.style.transform='translateY(24px)';el.style.transition='opacity 0.7s ease '+(i*.12)+'s,transform 0.7s ease '+(i*.12)+'s';setTimeout(function(){el.style.opacity='1';el.style.transform='translateY(0)';},100);});
+  var ss=document.querySelectorAll('section[id]'),nl=document.querySelectorAll('.nav-links a[href^="#"]');
+  window.addEventListener('scroll',function(){var c='';ss.forEach(function(s){if(window.scrollY>=s.offsetTop-80)c=s.getAttribute('id');});nl.forEach(function(a){var active=a.getAttribute('href')==='#'+c;a.style.color=active?'#0071e3':'';a.style.opacity=active?'1':'';});},{passive:true});
+})();
+</script>
+</body>
+</html>
