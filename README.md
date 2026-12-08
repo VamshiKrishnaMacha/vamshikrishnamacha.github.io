@@ -1,29 +1,3 @@
-# Vamshi Krishna Macha — Personal Brand & Engineering Portfolio
-
-[Visit the website](https://vamshikrishnamacha.github.io/) · [Visual case studies](https://vamshikrishnamacha.github.io/case-studies/) · [GitHub](https://github.com/VamshiKrishnaMacha)
-
-## Cinematic dark-first edition
-
-The homepage combines the Signature, Authority and Intelligence Lab concepts: default black appearance with a persistent light switch; original professional photos; cinematic scanning animation; on-demand local road-inspection GIF and repository video; interactive agent diagram; animated source-linked metrics; Oracle credentials, WorldQuant fellowship and separately labeled SUNY GPA; and a hypothetical automation time-savings calculator. No client impact, rank, or live inference is asserted by the illustrations. The static and Next.js versions share content, CSS and script.
-
-## Client-facing redesign
-
-The homepage is an independent, minimalist, responsive brand experience with original portfolio photography, scoped AI services, project filters, expandable case studies, repository-reported metrics, career timeline, credentials, research, recognition, and prefilled email project inquiries. No server or tracking scripts are required. The same markup and CSS are provided for both the root static site and the Next.js export. Existing photo assets and the technical exhibition are retained.
-
-- `index.html`, `brand.css`, `images/`: static homepage (branch deployment)
-- `portfolio/app/page.tsx`, `portfolio/app/brand.css`, `portfolio/data/brand.ts`: Next.js homepage (Actions deployment)
-- `portfolio/app/exhibition/page.tsx`: previous interactive technical exhibition
-- `portfolio-archive.html`: previous root homepage, with its original CSS and JS retained
-- `case-studies/`: existing visual gallery
-
-## Deployment
-
-If Pages uses main/root branch deployment, the new root homepage is ready. If Pages uses GitHub Actions, run **Actions → Portfolio Pages artifact → Run workflow → main → deploy = true**. The existing workflow builds, lints, typechecks and exports the Next.js version. A commit alone does not establish that Pages deployed successfully.
-
-Project images are illustrative. Numerical claims without supporting artifacts were omitted; project and education descriptions follow existing portfolio records. Planned projects are marked in development. The contact link uses mailto, not a server-side form.
-
-## Previous repository documentation
-
 <p align="center"><img src="docs/portfolio-banner.svg" alt="Engineering Portfolio" width="100%"></p>
 <p align="center">
   <img alt="HTML" src="https://img.shields.io/badge/HTML-0f3452?style=for-the-badge">

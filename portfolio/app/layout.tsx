@@ -8,7 +8,7 @@ import "./story.css";
 import "./editorial.css";
 import "./appearance.css";
 
-const title = "Vamshi Krishna Macha | Applied AI & Intelligent Systems Engineer";
+const title = "Vamshi Krishna Macha | AI Evaluation Specialist";
 const description = "Explore Vamshi Krishna Macha’s work in responsible AI, LLM quality assurance, agentic benchmarks, computer vision, and document intelligence.";
 
 export const metadata: Metadata = {
@@ -25,7 +25,7 @@ const person = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Vamshi Krishna Macha",
-  jobTitle: "Applied AI & Intelligent Systems Engineer",
+  jobTitle: "AI Evaluation Specialist",
   url: siteUrl,
   image: siteUrl + "/images/profile.png",
   sameAs: [links.linkedin, links.github, links.devfest],
