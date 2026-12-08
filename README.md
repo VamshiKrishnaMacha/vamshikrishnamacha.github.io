@@ -1,3 +1,35 @@
+<p align="center"><img src="docs/portfolio-banner.svg" alt="Engineering Portfolio" width="100%"></p>
+<p align="center">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-0f3452?style=for-the-badge">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-0f3452?style=for-the-badge">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0f3452?style=for-the-badge">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-0f3452?style=for-the-badge">
+</p>
+<p align="center"><a href="#repository-navigation"><img alt="Browse" src="https://img.shields.io/badge/BROWSE-REPOSITORY-0f766e?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/vamshikrishnamacha.github.io/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
+
+[![Visit live portfolio](https://img.shields.io/badge/VISIT-LIVE%20PORTFOLIO-0f766e?style=for-the-badge)](https://vamshikrishnamacha.github.io)
+
+This is the source repository for the portfolio website. The redesign below affects repository documentation only; no deployed site source files were changed. Existing numerical claims in the site documentation have not been independently verified.
+
+## Repository navigation
+
+[index.html](index.html) · [style.css](style.css) · [script.js](script.js) · [portfolio/](portfolio/) · [CONTENT_REVIEW.md](CONTENT_REVIEW.md)
+
+<details open><summary><b>Repository map — selected files</b></summary>
+
+```text
+├── index.html
+├── style.css
+├── script.js
+├── portfolio/
+└── CONTENT_REVIEW.md
+```
+</details>
+
+**Keywords:** HTML · CSS · JavaScript · GitHub Pages · Explore skills · Review projects · Read research
+
+## Project documentation
+
 # Vamshi Krishna Macha — AI Engineer Portfolio
 
 > Production-ready GitHub Pages portfolio — zero external runtime dependencies.
@@ -47,3 +79,4 @@ Replace the form action in `index.html`:
 <form action="https://formspree.io/f/YOUR_FORM_ID" ...>
 ```
 Sign up at [formspree.io](https://formspree.io) (free tier available).
+
