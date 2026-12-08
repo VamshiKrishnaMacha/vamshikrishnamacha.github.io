@@ -11,6 +11,20 @@
 
 This is the source repository for the portfolio website. The redesign below affects repository documentation only; no deployed site source files were changed. Existing numerical claims in the site documentation have not been independently verified.
 
+## Engineering cinema — interactive case-study gallery
+
+<a href="case-studies/index.html"><img src="https://raw.githubusercontent.com/VamshiKrishnaMacha/VamshiKrishnaMacha/main/assets/cinematic-hero.svg" width="100%" alt="Cinematic engineering portfolio and case-study gallery"></a>
+
+The new standalone gallery contains **13 source-linked visual case studies** with domain filters, responsive project cards, existing RAG screenshots, a verified road project video-file link, and a clear distinction between conceptual illustrations and real artifacts. It uses plain HTML, CSS and JavaScript; the original portfolio website remains unchanged.
+
+- [Static gallery source](case-studies/index.html)
+- [Next.js public asset copy](portfolio/public/case-studies/index.html)
+- [Intended live gallery](https://vamshikrishnamacha.github.io/case-studies/)
+
+The Pages workflow currently requires a manual deployment for the Next.js build. This documentation update commits the gallery source but does not claim a successful new live deployment.
+
+---
+
 ## Technical case study
 
 <p align="center"><img src="docs/technical-capabilities.svg" width="100%" alt="Engineering Portfolio Experience technical capabilities"></p>
