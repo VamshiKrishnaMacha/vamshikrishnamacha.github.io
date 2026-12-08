@@ -11,6 +11,31 @@
 
 This is the source repository for the portfolio website. The redesign below affects repository documentation only; no deployed site source files were changed. Existing numerical claims in the site documentation have not been independently verified.
 
+## Technical case study
+
+<p align="center"><img src="docs/technical-capabilities.svg" width="100%" alt="Engineering Portfolio Experience technical capabilities"></p>
+
+A static personal engineering portfolio with semantic sections, a CSS visual system and native JavaScript interactions. The inspected script implements IntersectionObserver-driven reveal/navigation, requestAnimationFrame animations and mobile navigation.
+
+### Implementation evidence
+
+| Technical layer | Evidence |
+|---|---|
+| **Information architecture** | Hero, experience, flagship Wagon railway project, projects, skills, research, education and contact |
+| **Frontend architecture** | HTML, CSS and vanilla JavaScript; no framework required for runtime |
+| **Interaction** | IntersectionObserver, requestAnimationFrame, particle canvas, counters and tilt effects |
+| **Deployment** | GitHub Pages static hosting; existing website source retained |
+
+### Validation and engineering roadmap
+
+No new site performance, accessibility or Lighthouse scores are asserted. Recommended validation: reduced-motion preferences, keyboard accessibility, responsive breakpoints, Core Web Vitals and contact-form delivery.
+
+### Technical competencies and search keywords
+
+Frontend Engineering, Semantic HTML5, CSS3, JavaScript, Responsive Web Design, IntersectionObserver, requestAnimationFrame, Canvas, UI Engineering, Progressive Enhancement, Accessibility, Static Site Deployment, GitHub Pages, SEO.
+
+---
+
 ## Repository navigation
 
 [index.html](index.html) · [style.css](style.css) · [script.js](script.js) · [portfolio/](portfolio/) · [CONTENT_REVIEW.md](CONTENT_REVIEW.md)
