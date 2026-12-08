@@ -2,6 +2,10 @@
 
 [Visit the website](https://vamshikrishnamacha.github.io/) · [Visual case studies](https://vamshikrishnamacha.github.io/case-studies/) · [GitHub](https://github.com/VamshiKrishnaMacha)
 
+## Cinematic dark-first edition
+
+The homepage combines the Signature, Authority and Intelligence Lab concepts: default black appearance with a persistent light switch; original professional photos; cinematic scanning animation; on-demand local road-inspection GIF and repository video; interactive agent diagram; animated source-linked metrics; Oracle credentials, WorldQuant fellowship and separately labeled SUNY GPA; and a hypothetical automation time-savings calculator. No client impact, rank, or live inference is asserted by the illustrations. The static and Next.js versions share content, CSS and script.
+
 ## Client-facing redesign
 
 The homepage is an independent, minimalist, responsive brand experience with original portfolio photography, scoped AI services, project filters, expandable case studies, repository-reported metrics, career timeline, credentials, research, recognition, and prefilled email project inquiries. No server or tracking scripts are required. The same markup and CSS are provided for both the root static site and the Next.js export. Existing photo assets and the technical exhibition are retained.
